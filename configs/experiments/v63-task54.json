@@ -1,0 +1,15 @@
+{
+  "version": "V6.3-task54",
+  "status": "train-calendar research candidate, seed0",
+  "reference_actor_sha256": "40e75c9529d9c6fd96cf534de2ada1735b10bee3c70664bb78a2bad71991ceb7",
+  "r6_registration_sha256": "d5c0c9c1fa6d3e7b1d84abb99fec7b68488ae586e645a8d64154172bf7aabb90",
+  "scenario_sha256": "dc3e6e8438c76138a533699ce251bf5931da2730ead26590f5ffacb5f8c5276c",
+  "task_checkpoint": null,
+  "controller": {
+    "preview": false,
+    "group_budget": true,
+    "stock_value": true,
+    "reserve_solar_work": true
+  },
+  "trained_comparators": ["task54_ppo_s0_3072", "task54_price_s0_3072", "task54_solar_s0_3072"]
+}

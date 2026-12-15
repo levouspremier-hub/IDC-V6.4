@@ -1,0 +1,9 @@
+{
+  "parent_run": "v64_section34_no_spill_s0",
+  "retry_run": "v64_section34_no_spill_s0_recovery",
+  "parent_registration_sha": "2300801e0e85101786f59b7355816924439c4e96f19ddd7dd1c85e7de514d97b",
+  "parent_checkpoint_sha": "c851b34062016c5016c04ad24909d03c3f2981713ab7bce469c59abbbf032ea3",
+  "parent_failure": "ValueError('primary rollout missed a deadline at offset 98')",
+  "revised_executor_from_window": 104,
+  "executor_sha": "d0a0db8d88f37ed9d0b2c11098c599c94039867c2f21f8f33a4afeafc3ceee3c"
+}

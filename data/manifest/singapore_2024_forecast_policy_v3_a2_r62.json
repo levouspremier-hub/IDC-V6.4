@@ -1,0 +1,52 @@
+{
+  "arrival_expected_amount_work_per_half_hour": 31.994,
+  "arrival_forecast_rule": "lambda_t = frozen_template[slot] * 31.994 work/half-hour（B6 expected，**不**读取 Poisson realization）",
+  "arrival_forecast_uses_expected": true,
+  "arrival_source_kind": "modeled_scenario",
+  "available_drivers": [
+    "price_sgd_per_kwh",
+    "system_load_mw",
+    "temperature_deg_c",
+    "wind_speed_10m_mps",
+    "ghi_w_per_m2"
+  ],
+  "b6_policy_path": "data/manifest/m13f_arrival_intensity_policy_v1.json",
+  "b6_policy_sha256": "7066a0e127bc28f6a56ad4e62810c34536e1eb13b3c3c134baa3a1e6c4bca251",
+  "canonical_manifest_path": "data/manifest/singapore_2024_half_hour.json",
+  "canonical_manifest_sha256": "e6484d6b050f100234a46811be30061f477bcc053b285854da5a882d2753b667",
+  "canonical_parquet_path": "data/processed/singapore_2024/half_hour.parquet",
+  "canonical_parquet_sha256": "dec76ea2e947f63d086767f443edbef5725cdfed7458a047ebba0ec7d70fddcd",
+  "contract_version": "contract-v9",
+  "empirical_workload_claim": false,
+  "exogenous_v3_manifest_path": "data/manifest/singapore_2024_exogenous_v3.json",
+  "exogenous_v3_manifest_sha256": "31cb241c2891ba2e687f704b233e2572223ebeed39dbf6257cf67d6569b07be4",
+  "exogenous_v3_parquet_path": "data/processed/singapore_2024/exogenous_drivers_v3.parquet",
+  "exogenous_v3_parquet_sha256": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612",
+  "exogenous_v3_source_manifest_path": "data/manifest/m13f_materialization_sources_v4.json",
+  "exogenous_v3_source_manifest_sha256": "73f75cefea4c62e6cdec75adf5efa1e4c21ff23c4ae4381c8a5402ded6c1f557",
+  "frequency": "30min",
+  "frozen_at_utc": "2026-11-07T18:41:31+00:00",
+  "information_policy": "closed_open_[origin-48, origin)",
+  "materializer_revision": "d28488df23af568ce14f91467794c8ba4eadf77c",
+  "period_steps": 48,
+  "readiness": {
+    "available_driver_forecasts_ready": true,
+    "formal_b6_scenario_candidate_ready": true,
+    "formal_scenario_bundle_ready": false,
+    "formal_training_ready": false
+  },
+  "schema": "m1.3feb2a-singapore-2024-forecast-policy-v3-a2-r62",
+  "seasonal_rule_source_policy_path": "data/manifest/singapore_2024_forecast_policy_v2_a2_r62.json",
+  "seasonal_rule_source_policy_sha256": "4c582ffa91844c6ed883f83b6c33038c9aca57b58c827a072f6c485ec5be82b6",
+  "seed_policy": null,
+  "split_manifest_path": "data/manifest/singapore_2024_splits.json",
+  "split_manifest_sha256": "a096535fcdec81534f8cc05671d34d879a7e9517d06be789510dea586149af27",
+  "supersedes": {
+    "note": "policy-v3 **只登记** policy-v2 并复用其五类 seasonal driver 规则；**不覆盖**、**不迁移**；现有 formal 入口在本卡后**仍**使用 policy-v2",
+    "policy_manifest_path": "data/manifest/singapore_2024_forecast_policy_v2_a2_r62.json",
+    "policy_manifest_schema": "m1.3g0-singapore-2024-forecast-policy-v2-a2-r62",
+    "policy_manifest_sha256": "4c582ffa91844c6ed883f83b6c33038c9aca57b58c827a072f6c485ec5be82b6",
+    "status": "registered_not_replaced"
+  },
+  "target_policy": "half_open_[origin, origin+C)"
+}

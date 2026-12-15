@@ -1,0 +1,25 @@
+{
+  "version": "V6.2",
+  "protocol": "pv60-joint-factor-ppo-v1",
+  "policy": "JointPPOPolicy",
+  "training_revision": "544c446e9f4d974b76f755e448c6b20e2ebd28d9",
+  "comparison": "v6.0/R6",
+  "scenario": "pv60_surplus",
+  "training_split": "train",
+  "initialization": "fresh",
+  "seeds": [
+    0,
+    1
+  ],
+  "batch_steps": 192,
+  "max_batches_per_seed": 521,
+  "max_actor_steps_per_seed": 100032,
+  "stage_actor_steps_per_seed": [
+    768,
+    10176,
+    50112,
+    100032
+  ],
+  "host": "the training host",
+  "workflow": "joint_ppo_18"
+}

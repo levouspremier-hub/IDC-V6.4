@@ -1,0 +1,15 @@
+{
+  "version": "V6.1",
+  "protocol": "pv60-v61-task-window-restore-v2",
+  "policy": "ServiceMarginTaskPolicy",
+  "deadline_reservation": "restore-aware-exact-v2",
+  "reference_policy_sha256": "258a9be5b150b2090f953d92222f593ba1aa1603b2b6e67475c6ca510d26eb8a",
+  "comparison": "v6.0/R6",
+  "initialization": "fresh",
+  "seed": 0,
+  "scenario": "pv60_surplus",
+  "requested_actor_steps": 1000000,
+  "batch_steps": 192,
+  "sampling_workers": 3,
+  "task_fit": "Refit dispatch coefficients on this run's train windows and conditional battery; use the registered service margin and train-only tariff library."
+}

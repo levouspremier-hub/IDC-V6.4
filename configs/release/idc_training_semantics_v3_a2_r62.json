@@ -1,0 +1,155 @@
+{
+  "asset_family": "idc-assets-20261028-a2-r62",
+  "assets": {
+    "arrival_mapper_policy": {
+      "path": "data/manifest/m13g_arrival_mapper_v1_a2_r62.json",
+      "sha256": "27944bf694feb68fad96f01eb70c7b59c278af320c44fdc5cc729550244bf67d"
+    },
+    "b6_arrival_policy": {
+      "path": "data/manifest/m13f_arrival_intensity_policy_v1.json",
+      "sha256": "7066a0e127bc28f6a56ad4e62810c34536e1eb13b3c3c134baa3a1e6c4bca251"
+    },
+    "canonical_manifest": {
+      "path": "data/manifest/singapore_2024_half_hour.json",
+      "sha256": "e6484d6b050f100234a46811be30061f477bcc053b285854da5a882d2753b667"
+    },
+    "canonical_parquet": {
+      "path": "data/processed/singapore_2024/half_hour.parquet",
+      "sha256": "dec76ea2e947f63d086767f443edbef5725cdfed7458a047ebba0ec7d70fddcd"
+    },
+    "env_release": {
+      "path": "configs/release/idc_formal_env_release_v1_a2_r62.json",
+      "sha256": "8a60222f9bde9fb82474d3a605226f24eb31b05d1fdbb9563efa213e822f5a92"
+    },
+    "exogenous_v3_manifest": {
+      "path": "data/manifest/singapore_2024_exogenous_v3.json",
+      "sha256": "31cb241c2891ba2e687f704b233e2572223ebeed39dbf6257cf67d6569b07be4"
+    },
+    "exogenous_v3_parquet": {
+      "path": "data/processed/singapore_2024/exogenous_drivers_v3.parquet",
+      "sha256": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612"
+    },
+    "exogenous_v3_source_manifest": {
+      "path": "data/manifest/m13f_materialization_sources_v4.json",
+      "sha256": "73f75cefea4c62e6cdec75adf5efa1e4c21ff23c4ae4381c8a5402ded6c1f557"
+    },
+    "experiment_matrix": {
+      "path": "configs/experiments/m9_experiment_matrix_v5_a2_r62.json",
+      "sha256": "07d1dc964205da12ba06bdf9a9825f96385dade602778b0ab95ed6074761d446"
+    },
+    "forecast_policy_v3": {
+      "path": "data/manifest/singapore_2024_forecast_policy_v3_a2_r62.json",
+      "sha256": "17aba27b61e1bb458ed385f6dfdd850d800fb38215b8c2e569a624e0631643c8"
+    },
+    "formal_split_manifest_train": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/train.json",
+      "sha256": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2"
+    },
+    "refs_v4": {
+      "path": "configs/frozen_refs/refs_v4_a2_r62.json",
+      "sha256": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    },
+    "training_config": {
+      "path": "configs/training/idc_training_config_v3_a2_r62.json",
+      "sha256": "cf6c0bbc3b4794c5ebc9d841f030a19c9e70438e1a235bf28b75ba7c846ffd03"
+    },
+    "truth_split_manifest": {
+      "path": "data/manifest/singapore_2024_splits.json",
+      "sha256": "a096535fcdec81534f8cc05671d34d879a7e9517d06be789510dea586149af27"
+    }
+  },
+  "execution_qualification_required": true,
+  "inherited_calibration": {
+    "current_hashes": {
+      "canonical_parquet": "dec76ea2e947f63d086767f443edbef5725cdfed7458a047ebba0ec7d70fddcd",
+      "env_release_v1": "8a60222f9bde9fb82474d3a605226f24eb31b05d1fdbb9563efa213e822f5a92",
+      "exogenous_v3_parquet": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612",
+      "formal_split_v5_train": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2",
+      "m13g_arrival_mapper_v1": "27944bf694feb68fad96f01eb70c7b59c278af320c44fdc5cc729550244bf67d",
+      "refs_v4": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    },
+    "family": "idc-assets-20261028-a2-r62",
+    "formal_training_ready": false,
+    "inherited_config_path": "configs/training/idc_training_config_v2_r5.json",
+    "inherited_config_sha256": "31e1ce5b83e0fb75e41f150c7079d64d0907ccddd823ea9313bf03c4239b0e39",
+    "measurement_scope": "historical train calibration; never current execution qualification",
+    "predecessor_registry_path": "configs/release/idc_asset_predecessors_a2_r62.json",
+    "predecessor_registry_sha256": "9b30913faf7a7faecc8c4e1884a907c7890a31342c9c67bf3856c3654fe04460",
+    "schema": "idc-asset-rebinding-v1"
+  },
+  "inventory_version": "terminal-inventory-v1",
+  "readiness": {
+    "formal_env_ready": true,
+    "formal_training_ready": false
+  },
+  "release_revision": "d28488df23af568ce14f91467794c8ba4eadf77c",
+  "reward_semantics": "common-sgd-potential-smooth-v1",
+  "schema": "idc-training-semantics-v3",
+  "semantics_binding": {
+    "checkpointing/inventory_eval_input.py": "81894be582f7ed99ecbb9f2fd1127c690c20fa2cd2835d2c01f2857cff5a0a3b",
+    "checkpointing/versioned.py": "3f8624dbc903f33a5fa26617e278e72838f797eff325c00538850bb1692ad897",
+    "contracts/cohorts.py": "f099f6655086c32e4e97837360bc44420f4acb8e4c2edc373cfd347a070250b7",
+    "contracts/environment_state.py": "4946d4cf19b32345c51ea9860877ea91fafbfd820877eec4b4bdcc8076cc106a",
+    "contracts/inventory.py": "b814abba59a0ce5b4ee5393642590d1bdf5f7e9748cf36a279ea3c59741265d5",
+    "contracts/models.py": "abc8952e07058b0da313e152552eb7f722afda3350f164beb6afb732557c0667",
+    "contracts/native_execution.py": "4d156cd5ada0c3862d22d9d30f864cfe6f83be1eb4649cbb5496b15d60d67370",
+    "contracts/policy_probability.py": "d291f8ed682cadf6e38d84526b42d317c60e2a3e20f5451203ccdd4a41f747ea",
+    "contracts/task_dispatch.py": "59abd237f6948273898aeabff9fe2ec67486341ee46b2d18aec393eadb40049b",
+    "contracts/task_execution.py": "7146cefadeffa654ac0a178e0e4df626f4c9eb81e9402bf8dbb90641ced97f41",
+    "contracts/validators.py": "4b2471e1d1087cc9fbe830821ce457833d542c21cc383437619035a1865e4c31",
+    "envs/idc_price_env.py": "e4457e1779b58929a0af27d73abef6427ce00fa701dedebaccf5f81a0c475093",
+    "evaluation/adapter.py": "0eaa6c4a09325d27421b38f887d047f3b218fa39cbd294481b99af0e0dd1eb3a",
+    "evaluation/cohort_metrics.py": "105dc930c2076f7f6eaf3a9755700cbb3d1d4940811df22b1b4e632765285caa",
+    "evaluation/inventory.py": "8e19d31ee01ad1c980d13321241231254c1a2ec4c7ab6b757eaf8c42084a56ab",
+    "evaluation/metrics.py": "fda68178d7eab3a60ad18e0adc44628ef86fbfa17f0f36404dec650c66ad3fbb",
+    "evaluation/service_standard.py": "05223db660e7d1b28db6716b6455d6e1d471748096b4fcebea7b2138fd3d0d15",
+    "idc_model/allocation.py": "e0b24b2e5c0483eba949577fe8ebe1fb3d8746c42081b67a6030b489f44498c8",
+    "idc_model/task.py": "0af9bae061b10ade0f401d35e905699c648d050a649237bea5a77134870bc5a2",
+    "planning/bounded_primary_witness.py": "9b8d8613df5cd62c82c22332e4a5018c2335f9d1c666396a54cbf9980213f966",
+    "planning/certificates.py": "05b75cca1b624008bb6a6b9e0274fe2a177c18c8cd0ee760f62e720f9780dec7",
+    "planning/charging_reserve_cuts.py": "21f9cb80c7616817345f63a0cb1dc2d064b17461c22a3676387bda53aaf3ec0b",
+    "planning/coordinates.py": "8c3a03032c419d6bea9d58728891f222fc3c80c6bda845003e74ab4187ef0412",
+    "planning/corrector.py": "1c4fef9ffb75482556e1d3c80bf7e562e52b91289d9aa47e5c329ab9ba0187fb",
+    "planning/coupled_primal_projection.py": "c60f879cd07052dbbeb0b0def20c9826965c77e7dbafd49d406c50cbe9d3e2e8",
+    "planning/current_assignment_bound.py": "2ced48e37326bdcc9e61dbedda98ce9634efe5320268477cd01b8773744510b2",
+    "planning/current_capacity_domain.py": "29a1c4f19255e4846e5017244b215d2d38b6291b9c87bbd3e016d8b8f4ae31bc",
+    "planning/execution_witness.py": "241518e085c3ee5083ca21c2ddbda2fe1ace91658d1c917d53112391d611cc72",
+    "planning/failure_provenance.py": "78b128874efa9b5b6e9d525999b926ee0579e578164460d184d23bffbfedcfa1",
+    "planning/fixed_zero_columns.py": "06dc49b0f295cebaa0de129e51e81fbc1b90d201e7d786b5be5dcea38f81180f",
+    "planning/future_service_witness.py": "6187b717d479755e34df3fc2bf416672caabbb390b282db821cbb71f622caef7",
+    "planning/mandatory_current_cost_domain.py": "e757a6d89216876b63794935f5d240322d12a601788c2f1b6520979cd7627a01",
+    "planning/mandatory_current_primal.py": "247437a1f364e88f134fcc6ed8d8317f22adadc96a3d1a51161ab1e45f463e3d",
+    "planning/mandatory_current_relaxation.py": "5c2b51c3c9e5f3831834dd01e41b8def28f16f24a4ea3885c10510782483d6df",
+    "planning/mixed_current_primal.py": "356df91214a0ef26f28088dfd07e5ea1dbb12e8562456b30b89ba9abd6b35d04",
+    "planning/model.py": "b7175a1868b96ee798c0282fa2f235bdc7bb083568b6300353ab780649a43766",
+    "planning/native_storage_modes.py": "b8fe8b6d85d3f8e22e15c49005bc9edf87534f65ec14f64d212fb855df048410",
+    "planning/numeric_contract.py": "009d014393e35317de62317425026241257a88640161bbabc54fbe37e5d89ce2",
+    "planning/primal_polish.py": "0c86891f82efa8b065aca7dc72ff9c94f372dd55e616fb0e5275f5e7cf5199e0",
+    "planning/primal_projection.py": "76d178a3bcf860fcb41d44eed22611cf66285572bf6712f4ad1f388cd2c6c354",
+    "planning/retained_primary_witness.py": "e40d675428a1d8eb3fa6f6612199e1497662f494383e4ef48aa3a1c8501f011e",
+    "planning/service_guard.py": "cbd197c1f03216c3829372b7d2170ba4d07bd8fa617f082f4f3c32f85b5e1215",
+    "planning/snapshot_adapter.py": "80e8d47552c824fab21b8ad697e81efc2e3de987b180d67a14256846ec109f5e",
+    "planning/task_domain.py": "6596a741c368895b4301283ec9d601c0307223d990e7a9eb3a2e9f5297e1df18",
+    "planning/task_ledger_witness.py": "e89a88ab6a59d32df3a7099e18d35b13a66b702dd2ed60aad6036146fe36e55a",
+    "planning/task_symmetry.py": "524929ae32a17bb776ba06c8a519d5947e4fd26664d8cb137cdca5d9caffa996",
+    "planning/tiny_service_rows.py": "044cef6686ba8ef9542ac5d3bfb0e5a9a57f25ecfa0c9c24412d9a14b0cc10ed",
+    "planning/two_step_start_covers.py": "9fda7fc1cffc97a31036585a243003a8dc6ca5bee417eb028425ab619b2c0c00",
+    "safe_rl/corrector_wrapper.py": "4a7d0b72f3f3d351babe3c057f3ceb4c69909d42308fac0f0352f8c1a34b230e",
+    "safe_rl_v2/buffer.py": "8837af6fa2f8cc353d925dff6d302ef6946cae87fe4d55be969fbbb2d937f396",
+    "safe_rl_v2/formal_train_loop.py": "39b54ac15adb3a0d19780f7522fbb59d003fc789789fd2e4e2e1b014196332ab",
+    "safe_rl_v2/inventory_diagnostics.py": "d42991c5f3683640193566aed18c676be1aeb472ead58b6dc7dce9b54ee1e000",
+    "safe_rl_v2/inventory_train.py": "1227365bab7affd0b4259a41526a86e17bf2621451539bb71c85a300197a65ca",
+    "safe_rl_v2/lagrangian.py": "9f72a9426ae5ae9e2264f5665853d41c521ff7b5da2e708cbb11d7e20d3ac04d",
+    "safe_rl_v2/models.py": "697143a4d0e1a5a7f860b2444543728acd839219630da6cfd4da271bbea5ba64",
+    "safe_rl_v2/policy.py": "d7af01be381428a01e755b0988897c891fafea91555c8bec4e705d83fe5cfdad",
+    "safe_rl_v2/policy_probability.py": "55fac6c625bd6caaa2f5fb2695d1815f8b85832667224abd7129cb2b850ee74c",
+    "safe_rl_v2/ppo_objective.py": "b7e665cc3714e2da99f945a5e526e6da5bb1ea5bac3596db2522675964713d69",
+    "safe_rl_v2/ppo_update.py": "42bf76e258677c4e2fc44cf81ea605b9213b6bec0924abe662daa5e99f31f348",
+    "safe_rl_v2/rollout.py": "e7750966d21610f48d0539ea003bc70d1dfcb7783839a04787707f16553fa79d",
+    "scenario/active_assets.py": "5b53ce80c21099d85ba693fb7ec3f439ee018e1d2c9b8058c53c092a3a9fed17",
+    "scenario/inventory_release.py": "217ad84c726021fea3d24804b90f4c261999d69dcf511121985b8e9e5212aa48",
+    "scenario/rebound_assets.py": "5f403b85ab8814706251183d53f2cc4009d323c532494f98207306a86253ad00",
+    "scenario/task_partition.py": "c924d85694519589ea3f4bb69bf852f47c260f686c42bce259fc2a3fe709b1a0",
+    "scripts/m6p2b_inventory_repair.py": "dd55cbe5c582dd7e838e08172540246b4b60a61ccbc2a497f43b1761b51fb0ce"
+  }
+}

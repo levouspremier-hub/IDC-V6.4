@@ -1,0 +1,36 @@
+{
+  "version": "V6.2",
+  "release_config": "configs/experiments/V6.2.json",
+  "protocol": "pv60-joint-factor-ppo-v1",
+  "split": "train",
+  "host": "the training host",
+  "seeds": [
+    0,
+    1
+  ],
+  "parent_actor_steps": 100032,
+  "batch_steps": 192,
+  "final_actor_steps": 1000128,
+  "total_batches_per_seed": 5209,
+  "additional_batches_per_seed": 4688,
+  "additional_stage_actor_steps": [
+    250176,
+    500160,
+    750144,
+    1000128
+  ],
+  "parent_runs": {
+    "0": {
+      "run": "joint_ppo_18_s0",
+      "checkpoint_sha256": "e56a290cf17621f7bb1464091fba2854f82c57bc778c6b31278c008d6012e237",
+      "report_sha256": "7d2f02ba19634b9319cbdd5e7f85c8d4d405769859e8591baf838424821fec0f",
+      "audit_sha256": "4a713ae4e3748916861721641cbd2f9bbcb18000bb55aa9c399c8a7adc7ba772"
+    },
+    "1": {
+      "run": "joint_ppo_18_s1",
+      "checkpoint_sha256": "7328327fc06295deff9aec6e4c50e31ce38330e7130a74e3c33c76bcc5a302bd",
+      "report_sha256": "a0ec99f05c042e9f1f5acf8f945e5821f12b3848141af1f320b444b1f7cd5c68",
+      "audit_sha256": "cdb1c29530969f9eecba7b56351ed6a6a020b296f60f5c5aebc762a36fc97d2c"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": "V6.2",
+  "original_revision": "f8560b447ac16c98f6ac67726ae148e51b1dabca",
+  "original_run": "v62_million_resume_18_s0",
+  "original_workspace": "/srv/idc/training/v62-million-resume18",
+  "seed": 0,
+  "cursor": 2808,
+  "actor_steps": 539136,
+  "journal": "9145671162487f5b602c2c2572acb2e1f215d6b7727537531a80f7c5c3da4300",
+  "hashes": {
+    "manifest.json": "d0ce9f034648edd5d36c62fad4e06c2845fcb5ef9672dcd088ed184eb73a5ec1",
+    "registration.json": "9ca34fc934a94319f295ce22b8f721014956daad59ea0d36511ed75c8d96fce0",
+    "resumed.pt": "c27d68b31b87a6710a35ec90f8653ef7535d7477a899fa66d5b82afc3ff42277",
+    "resumed_first_update.pt": "ae01607ba0eb172ae3305d37870ce950a33d81e0ea224e3bf4a7e979e1fe5821",
+    "boundary.pt": "3a0b1d1aab58217f073a65c2a34c724fed3a83b4a5a50bccefed51c684ed37e8",
+    "progress.json": "8cb61a7af1bc4310c3f538d7e8251400d5f050f578d1b6e49fad7449fea7abc9",
+    "batch_2808_stats.json": "8cb61a7af1bc4310c3f538d7e8251400d5f050f578d1b6e49fad7449fea7abc9",
+    "actor_step_250176.pt": "76f719c526fe1a6a9abee1eaaf42f03dd7d7efd35aafcd881257db6088ba91ec",
+    "actor_step_500160.pt": "0c38d528421558747d8113bda0629a53ba2346482c553fa888ed526f9131e50f",
+    "stages/actor_step_250176.json": "c6c5f16db511350edf389ee5b24d54622b0c00807393ce5f62b9709496dbe518",
+    "stages/actor_step_500160.json": "52db80f3a14f82f94a35a67ab141c39e4ef5764262588a47dd6b49befb47ea7b"
+  },
+  "uncommitted_trajectories": {
+    "batch_2809.json.gz": "f9c6f4fe3935102293d567eb02cdc4c66e9e07905396ac3ef3d5c599283e51cd",
+    "critic_2809_soc10.json.gz": "2023f86956ff674e4f898550df7194aa50bd7497d2fe5a79df0ed9b0b1110f16",
+    "critic_2809_soc90.json.gz": "1cb4fbb656fe780a370b00eab3c772c8b04d458ce813176555bd937542e75346"
+  },
+  "stage_trace_set_sha256": "815c2ba4f6ece3d0d79019426a73d24c8b421392b36b877ad67ee3b8ec72d838"
+}

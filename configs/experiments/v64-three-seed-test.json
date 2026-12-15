@@ -1,0 +1,16 @@
+{
+  "seeds": [0, 1, 2],
+  "arms": ["joint_rule", "joint0", "joint1", "joint2", "battery2", "zero0", "zero1", "zero2"],
+  "checkpoint_sha256": {
+    "0": "1e19fd917598d55cd1d4497494c8db3dcbcddce559f620e4a9726d7908a4820b",
+    "1": "ff4dc925bfe33bde09a6a7a4edefe117d11ab2a935b1c69eab6921f512c2d265",
+    "2": "deb41c946ca783c0563519b7f0106bd7c3d3fcebd0ddf23c72baff5c7373bbdc"
+  },
+  "zero_sha256": {
+    "0": "45a0ac30013740bfd25b3d868432d7b0bc90f638bf68dad82a64b7b440d74884",
+    "1": "3890efc32f50e5f20bbd0ee21e61bf64e53b30f4df4c051511c62e5beb0575c5",
+    "2": "5bd366212f86ee71e6a7c89be93640a2ac14c86c659164c4a29c23f6d2b8648e"
+  },
+  "comparison": "Append seed2 vs rule and own greedy EDF battery-only; all three own zero vs final. Replay existing rule and joint0/1 as trajectory anchors. Reuse archived rule/battery pairs for seeds 0/1 only after checking anchor records against original windows. Use revised deadline executor for all arms. No new fitting.",
+  "interval": "Per seed and calendar, bootstrap matched six-day windows with replacement; 20000 paired replicates, RNG 20261205, two-sided 95% percentile interval on the reduction in ratio of sums. Positive values mean a lower candidate cost. Descriptive across dates, conditional on the seed; adjoining windows may share temporal dependence."
+}

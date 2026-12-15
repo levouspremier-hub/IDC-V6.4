@@ -1,0 +1,16 @@
+{
+  "version": "V6.3",
+  "controller_schema": "pv60-booked-solar-job-service-v1",
+  "mode": "solar_reserved",
+  "seed": 0,
+  "initialization": "fresh task head and optimizer; registered R6 storage",
+  "requested_steps": 200000,
+  "steps_per_window": 192,
+  "stage_windows": [0, 261, 521, 782, 1042],
+  "windows_per_update": 4,
+  "workers": 12,
+  "learning_rate": 0.025,
+  "primary_offsets": [0, 72, 138, 152, 202],
+  "additional_offsets": [12, 92, 165, 179],
+  "v62_seed2_checkpoint_sha256": "8dbbdcadc1b4a13d67c76e531b17810075f09a3b8441902355fe2cd4ff869170"
+}

@@ -1,0 +1,907 @@
+{
+  "pairs": [
+    {
+      "start": 1,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 136.24736525956365,
+      "direct_pv_in_ref_spill_delta": 4.347285729764183,
+      "work_in_ref_high_grid_delta": -57.696570434779446,
+      "work_in_ref_low_grid_delta": -194.38067897209734
+    },
+    {
+      "start": 1,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 61.41198944930355,
+      "direct_pv_in_ref_spill_delta": 10.419195569343328,
+      "work_in_ref_high_grid_delta": 78.56209141146203,
+      "work_in_ref_low_grid_delta": -197.59828666857615
+    },
+    {
+      "start": 1,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 131.10982320864068,
+      "direct_pv_in_ref_spill_delta": 3.638399444275711,
+      "work_in_ref_high_grid_delta": -278.87325683449717,
+      "work_in_ref_low_grid_delta": -176.54314052970602
+    },
+    {
+      "start": 1,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 70.85626575434307,
+      "direct_pv_in_ref_spill_delta": 2.5188573853058536,
+      "work_in_ref_high_grid_delta": -58.021426551166556,
+      "work_in_ref_low_grid_delta": -184.63129387283706
+    },
+    {
+      "start": 1,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 9.418490994179002,
+      "direct_pv_in_ref_spill_delta": 9.314457493575743,
+      "work_in_ref_high_grid_delta": 104.31728273934465,
+      "work_in_ref_low_grid_delta": -189.8793508071172
+    },
+    {
+      "start": 1,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 91.90171920893458,
+      "direct_pv_in_ref_spill_delta": 2.544834306453682,
+      "work_in_ref_high_grid_delta": -247.28102291008668,
+      "work_in_ref_low_grid_delta": -168.8242046682471
+    },
+    {
+      "start": 7,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": false,
+      "work_in_ref_spill_delta": 14.58774961686817,
+      "direct_pv_in_ref_spill_delta": 1.5847865418427292,
+      "work_in_ref_high_grid_delta": -197.98294290309207,
+      "work_in_ref_low_grid_delta": 85.38666222352143
+    },
+    {
+      "start": 7,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 28.19858117380008,
+      "direct_pv_in_ref_spill_delta": 2.609705853128329,
+      "work_in_ref_high_grid_delta": 86.84384254194839,
+      "work_in_ref_low_grid_delta": -115.78758428630334
+    },
+    {
+      "start": 7,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 26.86274181963544,
+      "direct_pv_in_ref_spill_delta": 0.9316573566955331,
+      "work_in_ref_high_grid_delta": -183.92581441062327,
+      "work_in_ref_low_grid_delta": -81.55290991901961
+    },
+    {
+      "start": 7,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": false,
+      "work_in_ref_spill_delta": -9.852649379873565,
+      "direct_pv_in_ref_spill_delta": 1.119227775687114,
+      "work_in_ref_high_grid_delta": -225.59093845326336,
+      "work_in_ref_low_grid_delta": 93.32382323214242
+    },
+    {
+      "start": 7,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 5.86278063014435,
+      "direct_pv_in_ref_spill_delta": 2.4986033568267105,
+      "work_in_ref_high_grid_delta": 71.95476389042865,
+      "work_in_ref_low_grid_delta": -103.21925661101572
+    },
+    {
+      "start": 7,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 17.119884676778284,
+      "direct_pv_in_ref_spill_delta": 0.7734763929610535,
+      "work_in_ref_high_grid_delta": -172.647393062143,
+      "work_in_ref_low_grid_delta": -68.98458224373196
+    },
+    {
+      "start": 13,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": false,
+      "work_in_ref_spill_delta": 210.49042137989454,
+      "direct_pv_in_ref_spill_delta": 6.4105203920708185,
+      "work_in_ref_high_grid_delta": -200.7898225641956,
+      "work_in_ref_low_grid_delta": -85.47898132752272
+    },
+    {
+      "start": 13,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -72.67312958181051,
+      "direct_pv_in_ref_spill_delta": 6.128392298144024,
+      "work_in_ref_high_grid_delta": 43.11748456934438,
+      "work_in_ref_low_grid_delta": -198.79328483804943
+    },
+    {
+      "start": 13,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 49.967197161889686,
+      "direct_pv_in_ref_spill_delta": 1.3747912010570502,
+      "work_in_ref_high_grid_delta": -239.41125155795265,
+      "work_in_ref_low_grid_delta": -98.30227291781533
+    },
+    {
+      "start": 13,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": false,
+      "work_in_ref_spill_delta": 140.45801089513716,
+      "direct_pv_in_ref_spill_delta": 4.764659998300156,
+      "work_in_ref_high_grid_delta": -169.17260481476134,
+      "work_in_ref_low_grid_delta": -27.643505137046535
+    },
+    {
+      "start": 13,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -96.99983594740515,
+      "direct_pv_in_ref_spill_delta": 5.871649242467163,
+      "work_in_ref_high_grid_delta": 88.14193784323359,
+      "work_in_ref_low_grid_delta": -140.95780864757324
+    },
+    {
+      "start": 13,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 49.342822161889686,
+      "direct_pv_in_ref_spill_delta": 1.3610441285046981,
+      "work_in_ref_high_grid_delta": -196.76256996948712,
+      "work_in_ref_low_grid_delta": -40.466796727339144
+    },
+    {
+      "start": 19,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 241.4953576213855,
+      "direct_pv_in_ref_spill_delta": 7.598187662719014,
+      "work_in_ref_high_grid_delta": -72.25697685889335,
+      "work_in_ref_low_grid_delta": -158.49208197705053
+    },
+    {
+      "start": 19,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 200.77511629670158,
+      "direct_pv_in_ref_spill_delta": 6.326237651258056,
+      "work_in_ref_high_grid_delta": 15.553309948062196,
+      "work_in_ref_low_grid_delta": -149.34562224857515
+    },
+    {
+      "start": 19,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 203.58355243716707,
+      "direct_pv_in_ref_spill_delta": 6.211851941644653,
+      "work_in_ref_high_grid_delta": -240.62851771044774,
+      "work_in_ref_low_grid_delta": -55.12846422749299
+    },
+    {
+      "start": 19,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 105.08635715166234,
+      "direct_pv_in_ref_spill_delta": 4.101657582978653,
+      "work_in_ref_high_grid_delta": -53.939095644799934,
+      "work_in_ref_low_grid_delta": -182.1995910051942
+    },
+    {
+      "start": 19,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 83.41236582697852,
+      "direct_pv_in_ref_spill_delta": 3.3700568420201824,
+      "work_in_ref_high_grid_delta": 33.871191162155625,
+      "work_in_ref_low_grid_delta": -140.95395316652656
+    },
+    {
+      "start": 19,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 84.37992042403518,
+      "direct_pv_in_ref_spill_delta": 3.2004549581022355,
+      "work_in_ref_high_grid_delta": -222.3106364963543,
+      "work_in_ref_low_grid_delta": -46.7367951454444
+    },
+    {
+      "start": 25,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 127.93516647339156,
+      "direct_pv_in_ref_spill_delta": 5.118552458866742,
+      "work_in_ref_high_grid_delta": -199.49369154548617,
+      "work_in_ref_low_grid_delta": 164.74936709152252
+    },
+    {
+      "start": 25,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 164.02478889400575,
+      "direct_pv_in_ref_spill_delta": 12.424790583014934,
+      "work_in_ref_high_grid_delta": -30.72209586872117,
+      "work_in_ref_low_grid_delta": -122.03502546197092
+    },
+    {
+      "start": 25,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 186.02707585129576,
+      "direct_pv_in_ref_spill_delta": 5.714631377529985,
+      "work_in_ref_high_grid_delta": -286.45776223842836,
+      "work_in_ref_low_grid_delta": 23.049582881533937
+    },
+    {
+      "start": 25,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 143.8227932698625,
+      "direct_pv_in_ref_spill_delta": 5.681916626810032,
+      "work_in_ref_high_grid_delta": -222.22819098042345,
+      "work_in_ref_low_grid_delta": 180.73832980548485
+    },
+    {
+      "start": 25,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 122.13397154564241,
+      "direct_pv_in_ref_spill_delta": 11.762192618549225,
+      "work_in_ref_high_grid_delta": -48.169470303658414,
+      "work_in_ref_low_grid_delta": -112.42856274800859
+    },
+    {
+      "start": 25,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 154.52273708261907,
+      "direct_pv_in_ref_spill_delta": 5.052033413064276,
+      "work_in_ref_high_grid_delta": -307.3161970947112,
+      "work_in_ref_low_grid_delta": 32.65604559549626
+    },
+    {
+      "start": 31,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 106.05322066686259,
+      "direct_pv_in_ref_spill_delta": 4.906435307106583,
+      "work_in_ref_high_grid_delta": 10.266350139234241,
+      "work_in_ref_low_grid_delta": 53.81749734924732
+    },
+    {
+      "start": 31,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -101.4707219158818,
+      "direct_pv_in_ref_spill_delta": 16.65975874692097,
+      "work_in_ref_high_grid_delta": 155.69917495529484,
+      "work_in_ref_low_grid_delta": -74.87766969703705
+    },
+    {
+      "start": 31,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 1.1999999999999957,
+      "direct_pv_in_ref_spill_delta": 0.14675339281799005,
+      "work_in_ref_high_grid_delta": -239.7928714915959,
+      "work_in_ref_low_grid_delta": 38.73643670459548
+    },
+    {
+      "start": 31,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 20.086593057916886,
+      "direct_pv_in_ref_spill_delta": 2.760240178351327,
+      "work_in_ref_high_grid_delta": 24.52592280017032,
+      "work_in_ref_low_grid_delta": 149.5813074640847
+    },
+    {
+      "start": 31,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -125.40709271671477,
+      "direct_pv_in_ref_spill_delta": 16.65975874692097,
+      "work_in_ref_high_grid_delta": 179.12983094956422,
+      "work_in_ref_low_grid_delta": 1.302853920285095
+    },
+    {
+      "start": 31,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 1.1999999999999957,
+      "direct_pv_in_ref_spill_delta": 0.14675339281799005,
+      "work_in_ref_high_grid_delta": -216.36221549732647,
+      "work_in_ref_low_grid_delta": 114.91696032191766
+    },
+    {
+      "start": 37,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 136.01475839013773,
+      "direct_pv_in_ref_spill_delta": 3.9850121924053203,
+      "work_in_ref_high_grid_delta": -12.880688978569594,
+      "work_in_ref_low_grid_delta": -192.01599469140643
+    },
+    {
+      "start": 37,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -10.199038886120785,
+      "direct_pv_in_ref_spill_delta": 8.318133145961546,
+      "work_in_ref_high_grid_delta": 11.821652728298275,
+      "work_in_ref_low_grid_delta": -260.49437911510574
+    },
+    {
+      "start": 37,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 14.470738808254442,
+      "direct_pv_in_ref_spill_delta": 0.40044110717219006,
+      "work_in_ref_high_grid_delta": -281.0845783173548,
+      "work_in_ref_low_grid_delta": -69.31451404458835
+    },
+    {
+      "start": 37,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 46.5919981666281,
+      "direct_pv_in_ref_spill_delta": 1.6510969115011251,
+      "work_in_ref_high_grid_delta": -7.56527738958512,
+      "work_in_ref_low_grid_delta": -88.41560622714321
+    },
+    {
+      "start": 37,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -52.797159977818055,
+      "direct_pv_in_ref_spill_delta": 7.869408914907836,
+      "work_in_ref_high_grid_delta": 44.0439826330315,
+      "work_in_ref_low_grid_delta": -243.56856346640666
+    },
+    {
+      "start": 37,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": -8.158904048888413,
+      "direct_pv_in_ref_spill_delta": -0.04828312388152156,
+      "work_in_ref_high_grid_delta": -251.06374498402144,
+      "work_in_ref_low_grid_delta": -52.38869839588924
+    },
+    {
+      "start": 43,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 84.79620676958282,
+      "direct_pv_in_ref_spill_delta": 2.531538301232297,
+      "work_in_ref_high_grid_delta": 29.956693595277233,
+      "work_in_ref_low_grid_delta": -318.32969427370176
+    },
+    {
+      "start": 43,
+      "seed": 0,
+      "reference": "R6",
+      "matched": false,
+      "work_in_ref_spill_delta": -20.154366938327,
+      "direct_pv_in_ref_spill_delta": 5.588172224088898,
+      "work_in_ref_high_grid_delta": -82.86042028286867,
+      "work_in_ref_low_grid_delta": -199.7522612958692
+    },
+    {
+      "start": 43,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 6.710897923219687,
+      "direct_pv_in_ref_spill_delta": 0.12751424425987423,
+      "work_in_ref_high_grid_delta": -232.4046107186258,
+      "work_in_ref_low_grid_delta": -168.67863128400722
+    },
+    {
+      "start": 43,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 8.327239928503245,
+      "direct_pv_in_ref_spill_delta": 0.7185761882510882,
+      "work_in_ref_high_grid_delta": 61.88522914561608,
+      "work_in_ref_low_grid_delta": -306.7351750194547
+    },
+    {
+      "start": 43,
+      "seed": 1,
+      "reference": "R6",
+      "matched": false,
+      "work_in_ref_spill_delta": -69.93544595069952,
+      "direct_pv_in_ref_spill_delta": 4.838195879493621,
+      "work_in_ref_high_grid_delta": -53.17772670227592,
+      "work_in_ref_low_grid_delta": -188.1577420416221
+    },
+    {
+      "start": 43,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": -23.301955882879085,
+      "direct_pv_in_ref_spill_delta": -0.6224621003354027,
+      "work_in_ref_high_grid_delta": -199.8592598977881,
+      "work_in_ref_low_grid_delta": -157.08411202976012
+    },
+    {
+      "start": 49,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 105.18881223505998,
+      "direct_pv_in_ref_spill_delta": 3.8188899810663237,
+      "work_in_ref_high_grid_delta": 42.89060012723335,
+      "work_in_ref_low_grid_delta": -177.02855423584026
+    },
+    {
+      "start": 49,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -23.8704440820292,
+      "direct_pv_in_ref_spill_delta": 1.2760085193563606,
+      "work_in_ref_high_grid_delta": 284.3338190490085,
+      "work_in_ref_low_grid_delta": -179.553507476109
+    },
+    {
+      "start": 49,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.0,
+      "direct_pv_in_ref_spill_delta": 0.0,
+      "work_in_ref_high_grid_delta": -67.14087771443799,
+      "work_in_ref_low_grid_delta": -93.35646263455622
+    },
+    {
+      "start": 49,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 49.843000901150326,
+      "direct_pv_in_ref_spill_delta": 2.544803691509677,
+      "work_in_ref_high_grid_delta": 73.77990712025331,
+      "work_in_ref_low_grid_delta": -155.2143756644117
+    },
+    {
+      "start": 49,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -14.680034250916503,
+      "direct_pv_in_ref_spill_delta": 1.460285654590911,
+      "work_in_ref_high_grid_delta": 327.37550568918573,
+      "work_in_ref_low_grid_delta": -157.7393289046804
+    },
+    {
+      "start": 49,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.0,
+      "direct_pv_in_ref_spill_delta": 0.0,
+      "work_in_ref_high_grid_delta": -22.424351523961818,
+      "work_in_ref_low_grid_delta": -71.54228406312765
+    },
+    {
+      "start": 55,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 53.28829963167522,
+      "direct_pv_in_ref_spill_delta": 1.4952591219976155,
+      "work_in_ref_high_grid_delta": 210.8893274755111,
+      "work_in_ref_low_grid_delta": -187.7434853193613
+    },
+    {
+      "start": 55,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -18.035888086817565,
+      "direct_pv_in_ref_spill_delta": 2.343390735313551,
+      "work_in_ref_high_grid_delta": 289.4187729464225,
+      "work_in_ref_low_grid_delta": -69.9751984829963
+    },
+    {
+      "start": 55,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.0,
+      "direct_pv_in_ref_spill_delta": 0.0,
+      "work_in_ref_high_grid_delta": -50.75118385666645,
+      "work_in_ref_low_grid_delta": -68.57561797349713
+    },
+    {
+      "start": 55,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 44.154977180459696,
+      "direct_pv_in_ref_spill_delta": 1.2708698614771459,
+      "work_in_ref_high_grid_delta": 101.74622109698595,
+      "work_in_ref_low_grid_delta": -155.3392535967489
+    },
+    {
+      "start": 55,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -19.710399975575246,
+      "direct_pv_in_ref_spill_delta": 2.343390735313551,
+      "work_in_ref_high_grid_delta": 315.7001776238591,
+      "work_in_ref_low_grid_delta": -37.57096676038388
+    },
+    {
+      "start": 55,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.0,
+      "direct_pv_in_ref_spill_delta": 0.0,
+      "work_in_ref_high_grid_delta": -37.26873663517503,
+      "work_in_ref_low_grid_delta": -36.17138625088472
+    },
+    {
+      "start": 61,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 75.91203715348217,
+      "direct_pv_in_ref_spill_delta": 2.5597888293117643,
+      "work_in_ref_high_grid_delta": 67.4757631555619,
+      "work_in_ref_low_grid_delta": -224.20006326790988
+    },
+    {
+      "start": 61,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.6229110290757482,
+      "direct_pv_in_ref_spill_delta": 5.944589058985628,
+      "work_in_ref_high_grid_delta": 8.335721116996545,
+      "work_in_ref_low_grid_delta": -218.99288199543
+    },
+    {
+      "start": 61,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 24.105535714285722,
+      "direct_pv_in_ref_spill_delta": 0.6650129230761266,
+      "work_in_ref_high_grid_delta": -287.6455459281374,
+      "work_in_ref_low_grid_delta": -80.79903549992036
+    },
+    {
+      "start": 61,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 54.58656691538694,
+      "direct_pv_in_ref_spill_delta": 2.1100182813123753,
+      "work_in_ref_high_grid_delta": 40.942499626760885,
+      "work_in_ref_low_grid_delta": -220.64428691980257
+    },
+    {
+      "start": 61,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -24.463130637590922,
+      "direct_pv_in_ref_spill_delta": 5.8333620089179465,
+      "work_in_ref_high_grid_delta": 21.45233905673647,
+      "work_in_ref_low_grid_delta": -221.0642485044656
+    },
+    {
+      "start": 61,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 20.535535714285718,
+      "direct_pv_in_ref_spill_delta": 0.5537858730084455,
+      "work_in_ref_high_grid_delta": -259.1337288989879,
+      "work_in_ref_low_grid_delta": -82.87040200895596
+    },
+    {
+      "start": 67,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 100.14208821314566,
+      "direct_pv_in_ref_spill_delta": 2.9916209199034913,
+      "work_in_ref_high_grid_delta": 28.07802571476639,
+      "work_in_ref_low_grid_delta": 121.39921027191329
+    },
+    {
+      "start": 67,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 85.55010062950774,
+      "direct_pv_in_ref_spill_delta": 6.29592438611629,
+      "work_in_ref_high_grid_delta": 58.67082935451569,
+      "work_in_ref_low_grid_delta": -80.99256907374607
+    },
+    {
+      "start": 67,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 92.6985348173391,
+      "direct_pv_in_ref_spill_delta": 2.80396605852709,
+      "work_in_ref_high_grid_delta": -203.637758227635,
+      "work_in_ref_low_grid_delta": 7.473209903177107
+    },
+    {
+      "start": 67,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 80.36867518740641,
+      "direct_pv_in_ref_spill_delta": 2.5412771568683716,
+      "work_in_ref_high_grid_delta": 62.57188177101601,
+      "work_in_ref_low_grid_delta": 203.57880490600917
+    },
+    {
+      "start": 67,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 52.350339242929664,
+      "direct_pv_in_ref_spill_delta": 5.572191830478129,
+      "work_in_ref_high_grid_delta": 115.01862102118235,
+      "work_in_ref_low_grid_delta": -12.064794921761806
+    },
+    {
+      "start": 67,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 70.91713652599913,
+      "direct_pv_in_ref_spill_delta": 2.2324076277924885,
+      "work_in_ref_high_grid_delta": -151.21121656096838,
+      "work_in_ref_low_grid_delta": 76.40098405516137
+    },
+    {
+      "start": 73,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 91.50879246093209,
+      "direct_pv_in_ref_spill_delta": 2.8021761272285355,
+      "work_in_ref_high_grid_delta": -48.22433859712216,
+      "work_in_ref_low_grid_delta": -249.56395418731262
+    },
+    {
+      "start": 73,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -56.818606080266,
+      "direct_pv_in_ref_spill_delta": 1.2086761604609206,
+      "work_in_ref_high_grid_delta": -37.87140936681161,
+      "work_in_ref_low_grid_delta": -193.77130756372458
+    },
+    {
+      "start": 73,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": -41.023091232024086,
+      "direct_pv_in_ref_spill_delta": -0.5908763768687981,
+      "work_in_ref_high_grid_delta": -147.28855525725515,
+      "work_in_ref_low_grid_delta": -85.78876312528168
+    },
+    {
+      "start": 73,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 23.75131315145854,
+      "direct_pv_in_ref_spill_delta": 1.049331205014525,
+      "work_in_ref_high_grid_delta": -33.77620987077334,
+      "work_in_ref_low_grid_delta": -227.91899742652916
+    },
+    {
+      "start": 73,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -104.27823108026601,
+      "direct_pv_in_ref_spill_delta": 0.04068130021776817,
+      "work_in_ref_high_grid_delta": -6.6010669061473735,
+      "work_in_ref_low_grid_delta": -179.02392921645907
+    },
+    {
+      "start": 73,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": -90.00699963871209,
+      "direct_pv_in_ref_spill_delta": -1.7588712371119506,
+      "work_in_ref_high_grid_delta": -116.80218585231168,
+      "work_in_ref_low_grid_delta": -71.04138477801617
+    },
+    {
+      "start": 79,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 38.73188338771745,
+      "direct_pv_in_ref_spill_delta": 1.1428375508257957,
+      "work_in_ref_high_grid_delta": 187.01920845012137,
+      "work_in_ref_low_grid_delta": -229.1228140033084
+    },
+    {
+      "start": 79,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": 2.100000000000005,
+      "direct_pv_in_ref_spill_delta": 3.665705012802219,
+      "work_in_ref_high_grid_delta": 168.62996288145158,
+      "work_in_ref_low_grid_delta": -162.67763086974776
+    },
+    {
+      "start": 79,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 1.2500000000000053,
+      "direct_pv_in_ref_spill_delta": 0.14451090342582695,
+      "work_in_ref_high_grid_delta": -166.10993811454446,
+      "work_in_ref_low_grid_delta": 17.163900472279053
+    },
+    {
+      "start": 79,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 23.575299960069483,
+      "direct_pv_in_ref_spill_delta": 0.7770569620465961,
+      "work_in_ref_high_grid_delta": 202.53205237718404,
+      "work_in_ref_low_grid_delta": -223.67003298782063
+    },
+    {
+      "start": 79,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -8.362742683692922,
+      "direct_pv_in_ref_spill_delta": 3.6558776554569192,
+      "work_in_ref_high_grid_delta": 177.32552109422852,
+      "work_in_ref_low_grid_delta": -158.38734985425995
+    },
+    {
+      "start": 79,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": 0.7625000000000046,
+      "direct_pv_in_ref_spill_delta": 0.13468354608052735,
+      "work_in_ref_high_grid_delta": -150.59709418748182,
+      "work_in_ref_low_grid_delta": 21.45418148776684
+    },
+    {
+      "start": 85,
+      "seed": 0,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 74.4356588808918,
+      "direct_pv_in_ref_spill_delta": 7.065895077505416,
+      "work_in_ref_high_grid_delta": 26.66959035624907,
+      "work_in_ref_low_grid_delta": -37.54180189431783
+    },
+    {
+      "start": 85,
+      "seed": 0,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -55.2196665253868,
+      "direct_pv_in_ref_spill_delta": 8.286738310959532,
+      "work_in_ref_high_grid_delta": -46.77479838471168,
+      "work_in_ref_low_grid_delta": -127.63008660296043
+    },
+    {
+      "start": 85,
+      "seed": 0,
+      "reference": "battery0",
+      "matched": true,
+      "work_in_ref_spill_delta": 5.028232997643162,
+      "direct_pv_in_ref_spill_delta": 0.2610561982255728,
+      "work_in_ref_high_grid_delta": -92.48785695610836,
+      "work_in_ref_low_grid_delta": -110.1283551560839
+    },
+    {
+      "start": 85,
+      "seed": 1,
+      "reference": "joint_rule",
+      "matched": true,
+      "work_in_ref_spill_delta": 17.797009336579457,
+      "direct_pv_in_ref_spill_delta": 4.789549818834318,
+      "work_in_ref_high_grid_delta": 59.65371375225915,
+      "work_in_ref_low_grid_delta": -88.19211462776909
+    },
+    {
+      "start": 85,
+      "seed": 1,
+      "reference": "R6",
+      "matched": true,
+      "work_in_ref_spill_delta": -85.04870461982091,
+      "direct_pv_in_ref_spill_delta": 7.448607667311159,
+      "work_in_ref_high_grid_delta": 4.433986558277756,
+      "work_in_ref_low_grid_delta": -108.45205088867473
+    },
+    {
+      "start": 85,
+      "seed": 1,
+      "reference": "battery1",
+      "matched": true,
+      "work_in_ref_spill_delta": -18.93212414521398,
+      "direct_pv_in_ref_spill_delta": -0.27142207628568027,
+      "work_in_ref_high_grid_delta": -76.14701411657443,
+      "work_in_ref_low_grid_delta": -90.9503194417982
+    }
+  ],
+  "failures": [],
+  "expected": 90,
+  "completed": 90
+}

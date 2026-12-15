@@ -1,0 +1,12 @@
+{
+  "schema": "grid-pv-surplus-v2",
+  "default_scenario": "pv60_surplus",
+  "base_contract_sha256": "b05118d0ba442e5bce930693091455fca9a708518685d3e6e09dbd6718e143df",
+  "source_kind": "modeled_scenario",
+  "measured_site_claim": false,
+  "scenarios": {
+    "pv60_surplus": {"pv_kwp": 60.0, "wind_kw": 0.0, "role": "main"}
+  },
+  "selection": "Signed 212-day training weather and frozen load, 5 kWp increments. At least half the days have two or more full-compute half-hours with 2 kW of spare solar. PV energy is 40 to 80 percent of site load and over half of cheap slots still draw grid power before storage. The cost/carbon/wear storage reference charges 5 to 25 percent from the grid. Among eligible sizes minimize the distance to 60 kWh median daily chargeable solar after efficiency and charging power limit, tie to smaller array.",
+  "accounting": "Same signed weather, issue times, forecasts, tariffs, workload, battery and grid connection as the base contract. No export. Available surplus is after compute and cooling. Full compute means all 20 groups at 0.85 load. Surplus charging and grid top-ups are discretionary."
+}

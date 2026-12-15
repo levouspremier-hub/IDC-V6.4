@@ -1,0 +1,16 @@
+{
+  "schema": "v64-section34-20261205-v1",
+  "seeds": [0, 1, 2],
+  "terminal_steps": 1000128,
+  "training_spill_sgd_per_kwh": 0,
+  "complete_spill_sgd_per_kwh": 0.188,
+  "seed0_revised_executor_from_window": 152,
+  "pv_scale_kw": 60,
+  "price_scale_sgd_kwh": 0.188,
+  "replicates": [0, 1, 2, 3, 4],
+  "noise_seed": 640305,
+  "levels": {"base": [0, 0], "pv05": [0.05, 0], "pv15": [0.15, 0], "pv30": [0.30, 0], "price10": [0, 0.10], "price25": [0, 0.25], "joint_high": [0.30, 0.25], "unsettled": [0, 0]},
+  "residual_method": "Sample consecutive four-day blocks wholly within V6.4 fitting windows, paired PV and price from the same calendar days. Divide each channel by training-library mean absolute residual (PV over issued daylight slots), then multiply by nominal amplitude and frozen physical scale. Use the same block for each method and each amplitude within window and replicate. PV clipped to [0,60] with night zero; retain negative prices. Quote realized forecast nMAE as well as perturbation amplitude.",
+  "unsettled": "Day-ahead current price, previous completed PV slot (issued value at midnight); common physical execution and settlement at truth. Mask current averaged temperature with its published estimate in decision functions.",
+  "primary": "Six-day per-window unpenalized bill, wear-inclusive cost, grid carbon, PV spill, delivery and terminal inventory. All registered windows first, paired diagnostics separately. Percent savings against same-information joint rule from annual total bills; equal-weight replicates per date, empirical paired 95% intervals by resampling dates 20000 times."
+}

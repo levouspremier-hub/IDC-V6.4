@@ -1,0 +1,1544 @@
+{
+  "asset_family": "idc-assets-20261028-a2-r62",
+  "eval_input_wiring": {
+    "does_not_claim": "只证明**接线可复现**；不宣称训练性能、收敛或策略优劣。",
+    "entry": "python -m scripts.export_eval_input_from_training_checkpoint",
+    "parameter_updates": 0,
+    "purpose": "读入现有**批次边界训练恢复 checkpoint**，从其真实 policy 权重导出 `checkpointing.eval_input` 格式，经正式 loader 与来源校验加载后交给 `evaluation.adapter` 在**同一 train episode** 上评估。",
+    "recorded": [
+      "源 checkpoint SHA-256",
+      "导出件 SHA-256",
+      "training_scope",
+      "版本",
+      "来源 hash",
+      "种子",
+      "代码 revision"
+    ],
+    "role_rule": "受控短跑源**只能**标 `controlled_short_run_eval_input`；**不得**冒充已审核的 `formal_training_policy`。"
+  },
+  "evaluation_schedule": {
+    "distinct_test_days": 92,
+    "episode_list_digest": "bbc394862d8ca8eb2240cc99416619f5fad75f720668f6c2d5f54bc2d230dee9",
+    "episodes_total": 153,
+    "min_required_test_days": 30,
+    "origin_rule": "各 split 内 local_origin 从 candidate_origins.start 起每 48 步一个",
+    "test": {
+      "count": 92,
+      "episodes": [
+        {
+          "local_origin": 0,
+          "split": "test",
+          "start": "2024-10-01T00:00:00+08:00"
+        },
+        {
+          "local_origin": 48,
+          "split": "test",
+          "start": "2024-10-02T00:00:00+08:00"
+        },
+        {
+          "local_origin": 96,
+          "split": "test",
+          "start": "2024-10-03T00:00:00+08:00"
+        },
+        {
+          "local_origin": 144,
+          "split": "test",
+          "start": "2024-10-04T00:00:00+08:00"
+        },
+        {
+          "local_origin": 192,
+          "split": "test",
+          "start": "2024-10-05T00:00:00+08:00"
+        },
+        {
+          "local_origin": 240,
+          "split": "test",
+          "start": "2024-10-06T00:00:00+08:00"
+        },
+        {
+          "local_origin": 288,
+          "split": "test",
+          "start": "2024-10-07T00:00:00+08:00"
+        },
+        {
+          "local_origin": 336,
+          "split": "test",
+          "start": "2024-10-08T00:00:00+08:00"
+        },
+        {
+          "local_origin": 384,
+          "split": "test",
+          "start": "2024-10-09T00:00:00+08:00"
+        },
+        {
+          "local_origin": 432,
+          "split": "test",
+          "start": "2024-10-10T00:00:00+08:00"
+        },
+        {
+          "local_origin": 480,
+          "split": "test",
+          "start": "2024-10-11T00:00:00+08:00"
+        },
+        {
+          "local_origin": 528,
+          "split": "test",
+          "start": "2024-10-12T00:00:00+08:00"
+        },
+        {
+          "local_origin": 576,
+          "split": "test",
+          "start": "2024-10-13T00:00:00+08:00"
+        },
+        {
+          "local_origin": 624,
+          "split": "test",
+          "start": "2024-10-14T00:00:00+08:00"
+        },
+        {
+          "local_origin": 672,
+          "split": "test",
+          "start": "2024-10-15T00:00:00+08:00"
+        },
+        {
+          "local_origin": 720,
+          "split": "test",
+          "start": "2024-10-16T00:00:00+08:00"
+        },
+        {
+          "local_origin": 768,
+          "split": "test",
+          "start": "2024-10-17T00:00:00+08:00"
+        },
+        {
+          "local_origin": 816,
+          "split": "test",
+          "start": "2024-10-18T00:00:00+08:00"
+        },
+        {
+          "local_origin": 864,
+          "split": "test",
+          "start": "2024-10-19T00:00:00+08:00"
+        },
+        {
+          "local_origin": 912,
+          "split": "test",
+          "start": "2024-10-20T00:00:00+08:00"
+        },
+        {
+          "local_origin": 960,
+          "split": "test",
+          "start": "2024-10-21T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1008,
+          "split": "test",
+          "start": "2024-10-22T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1056,
+          "split": "test",
+          "start": "2024-10-23T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1104,
+          "split": "test",
+          "start": "2024-10-24T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1152,
+          "split": "test",
+          "start": "2024-10-25T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1200,
+          "split": "test",
+          "start": "2024-10-26T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1248,
+          "split": "test",
+          "start": "2024-10-27T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1296,
+          "split": "test",
+          "start": "2024-10-28T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1344,
+          "split": "test",
+          "start": "2024-10-29T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1392,
+          "split": "test",
+          "start": "2024-10-30T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1440,
+          "split": "test",
+          "start": "2024-10-31T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1488,
+          "split": "test",
+          "start": "2024-11-01T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1536,
+          "split": "test",
+          "start": "2024-11-02T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1584,
+          "split": "test",
+          "start": "2024-11-03T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1632,
+          "split": "test",
+          "start": "2024-11-04T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1680,
+          "split": "test",
+          "start": "2024-11-05T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1728,
+          "split": "test",
+          "start": "2024-11-06T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1776,
+          "split": "test",
+          "start": "2024-11-07T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1824,
+          "split": "test",
+          "start": "2024-11-08T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1872,
+          "split": "test",
+          "start": "2024-11-09T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1920,
+          "split": "test",
+          "start": "2024-11-10T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1968,
+          "split": "test",
+          "start": "2024-11-11T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2016,
+          "split": "test",
+          "start": "2024-11-12T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2064,
+          "split": "test",
+          "start": "2024-11-13T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2112,
+          "split": "test",
+          "start": "2024-11-14T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2160,
+          "split": "test",
+          "start": "2024-11-15T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2208,
+          "split": "test",
+          "start": "2024-11-16T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2256,
+          "split": "test",
+          "start": "2024-11-17T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2304,
+          "split": "test",
+          "start": "2024-11-18T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2352,
+          "split": "test",
+          "start": "2024-11-19T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2400,
+          "split": "test",
+          "start": "2024-11-20T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2448,
+          "split": "test",
+          "start": "2024-11-21T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2496,
+          "split": "test",
+          "start": "2024-11-22T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2544,
+          "split": "test",
+          "start": "2024-11-23T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2592,
+          "split": "test",
+          "start": "2024-11-24T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2640,
+          "split": "test",
+          "start": "2024-11-25T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2688,
+          "split": "test",
+          "start": "2024-11-26T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2736,
+          "split": "test",
+          "start": "2024-11-27T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2784,
+          "split": "test",
+          "start": "2024-11-28T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2832,
+          "split": "test",
+          "start": "2024-11-29T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2880,
+          "split": "test",
+          "start": "2024-11-30T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2928,
+          "split": "test",
+          "start": "2024-12-01T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2976,
+          "split": "test",
+          "start": "2024-12-02T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3024,
+          "split": "test",
+          "start": "2024-12-03T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3072,
+          "split": "test",
+          "start": "2024-12-04T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3120,
+          "split": "test",
+          "start": "2024-12-05T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3168,
+          "split": "test",
+          "start": "2024-12-06T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3216,
+          "split": "test",
+          "start": "2024-12-07T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3264,
+          "split": "test",
+          "start": "2024-12-08T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3312,
+          "split": "test",
+          "start": "2024-12-09T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3360,
+          "split": "test",
+          "start": "2024-12-10T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3408,
+          "split": "test",
+          "start": "2024-12-11T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3456,
+          "split": "test",
+          "start": "2024-12-12T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3504,
+          "split": "test",
+          "start": "2024-12-13T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3552,
+          "split": "test",
+          "start": "2024-12-14T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3600,
+          "split": "test",
+          "start": "2024-12-15T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3648,
+          "split": "test",
+          "start": "2024-12-16T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3696,
+          "split": "test",
+          "start": "2024-12-17T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3744,
+          "split": "test",
+          "start": "2024-12-18T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3792,
+          "split": "test",
+          "start": "2024-12-19T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3840,
+          "split": "test",
+          "start": "2024-12-20T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3888,
+          "split": "test",
+          "start": "2024-12-21T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3936,
+          "split": "test",
+          "start": "2024-12-22T00:00:00+08:00"
+        },
+        {
+          "local_origin": 3984,
+          "split": "test",
+          "start": "2024-12-23T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4032,
+          "split": "test",
+          "start": "2024-12-24T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4080,
+          "split": "test",
+          "start": "2024-12-25T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4128,
+          "split": "test",
+          "start": "2024-12-26T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4176,
+          "split": "test",
+          "start": "2024-12-27T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4224,
+          "split": "test",
+          "start": "2024-12-28T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4272,
+          "split": "test",
+          "start": "2024-12-29T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4320,
+          "split": "test",
+          "start": "2024-12-30T00:00:00+08:00"
+        },
+        {
+          "local_origin": 4368,
+          "split": "test",
+          "start": "2024-12-31T00:00:00+08:00"
+        }
+      ],
+      "time_range": {
+        "end_exclusive": "2025-01-01T00:00:00+08:00",
+        "start": "2024-10-01T00:00:00+08:00",
+        "timezone": "Asia/Singapore"
+      }
+    },
+    "truth_not_read": "清单**只**由 split manifest 的 time_range / candidate_origins / frequency 生成；**未**读取 validation/test 的真值、预测数值，**未**运行任何评估。",
+    "validation": {
+      "count": 61,
+      "episodes": [
+        {
+          "local_origin": 0,
+          "split": "validation",
+          "start": "2024-08-01T00:00:00+08:00"
+        },
+        {
+          "local_origin": 48,
+          "split": "validation",
+          "start": "2024-08-02T00:00:00+08:00"
+        },
+        {
+          "local_origin": 96,
+          "split": "validation",
+          "start": "2024-08-03T00:00:00+08:00"
+        },
+        {
+          "local_origin": 144,
+          "split": "validation",
+          "start": "2024-08-04T00:00:00+08:00"
+        },
+        {
+          "local_origin": 192,
+          "split": "validation",
+          "start": "2024-08-05T00:00:00+08:00"
+        },
+        {
+          "local_origin": 240,
+          "split": "validation",
+          "start": "2024-08-06T00:00:00+08:00"
+        },
+        {
+          "local_origin": 288,
+          "split": "validation",
+          "start": "2024-08-07T00:00:00+08:00"
+        },
+        {
+          "local_origin": 336,
+          "split": "validation",
+          "start": "2024-08-08T00:00:00+08:00"
+        },
+        {
+          "local_origin": 384,
+          "split": "validation",
+          "start": "2024-08-09T00:00:00+08:00"
+        },
+        {
+          "local_origin": 432,
+          "split": "validation",
+          "start": "2024-08-10T00:00:00+08:00"
+        },
+        {
+          "local_origin": 480,
+          "split": "validation",
+          "start": "2024-08-11T00:00:00+08:00"
+        },
+        {
+          "local_origin": 528,
+          "split": "validation",
+          "start": "2024-08-12T00:00:00+08:00"
+        },
+        {
+          "local_origin": 576,
+          "split": "validation",
+          "start": "2024-08-13T00:00:00+08:00"
+        },
+        {
+          "local_origin": 624,
+          "split": "validation",
+          "start": "2024-08-14T00:00:00+08:00"
+        },
+        {
+          "local_origin": 672,
+          "split": "validation",
+          "start": "2024-08-15T00:00:00+08:00"
+        },
+        {
+          "local_origin": 720,
+          "split": "validation",
+          "start": "2024-08-16T00:00:00+08:00"
+        },
+        {
+          "local_origin": 768,
+          "split": "validation",
+          "start": "2024-08-17T00:00:00+08:00"
+        },
+        {
+          "local_origin": 816,
+          "split": "validation",
+          "start": "2024-08-18T00:00:00+08:00"
+        },
+        {
+          "local_origin": 864,
+          "split": "validation",
+          "start": "2024-08-19T00:00:00+08:00"
+        },
+        {
+          "local_origin": 912,
+          "split": "validation",
+          "start": "2024-08-20T00:00:00+08:00"
+        },
+        {
+          "local_origin": 960,
+          "split": "validation",
+          "start": "2024-08-21T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1008,
+          "split": "validation",
+          "start": "2024-08-22T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1056,
+          "split": "validation",
+          "start": "2024-08-23T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1104,
+          "split": "validation",
+          "start": "2024-08-24T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1152,
+          "split": "validation",
+          "start": "2024-08-25T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1200,
+          "split": "validation",
+          "start": "2024-08-26T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1248,
+          "split": "validation",
+          "start": "2024-08-27T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1296,
+          "split": "validation",
+          "start": "2024-08-28T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1344,
+          "split": "validation",
+          "start": "2024-08-29T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1392,
+          "split": "validation",
+          "start": "2024-08-30T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1440,
+          "split": "validation",
+          "start": "2024-08-31T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1488,
+          "split": "validation",
+          "start": "2024-09-01T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1536,
+          "split": "validation",
+          "start": "2024-09-02T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1584,
+          "split": "validation",
+          "start": "2024-09-03T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1632,
+          "split": "validation",
+          "start": "2024-09-04T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1680,
+          "split": "validation",
+          "start": "2024-09-05T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1728,
+          "split": "validation",
+          "start": "2024-09-06T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1776,
+          "split": "validation",
+          "start": "2024-09-07T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1824,
+          "split": "validation",
+          "start": "2024-09-08T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1872,
+          "split": "validation",
+          "start": "2024-09-09T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1920,
+          "split": "validation",
+          "start": "2024-09-10T00:00:00+08:00"
+        },
+        {
+          "local_origin": 1968,
+          "split": "validation",
+          "start": "2024-09-11T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2016,
+          "split": "validation",
+          "start": "2024-09-12T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2064,
+          "split": "validation",
+          "start": "2024-09-13T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2112,
+          "split": "validation",
+          "start": "2024-09-14T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2160,
+          "split": "validation",
+          "start": "2024-09-15T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2208,
+          "split": "validation",
+          "start": "2024-09-16T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2256,
+          "split": "validation",
+          "start": "2024-09-17T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2304,
+          "split": "validation",
+          "start": "2024-09-18T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2352,
+          "split": "validation",
+          "start": "2024-09-19T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2400,
+          "split": "validation",
+          "start": "2024-09-20T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2448,
+          "split": "validation",
+          "start": "2024-09-21T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2496,
+          "split": "validation",
+          "start": "2024-09-22T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2544,
+          "split": "validation",
+          "start": "2024-09-23T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2592,
+          "split": "validation",
+          "start": "2024-09-24T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2640,
+          "split": "validation",
+          "start": "2024-09-25T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2688,
+          "split": "validation",
+          "start": "2024-09-26T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2736,
+          "split": "validation",
+          "start": "2024-09-27T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2784,
+          "split": "validation",
+          "start": "2024-09-28T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2832,
+          "split": "validation",
+          "start": "2024-09-29T00:00:00+08:00"
+        },
+        {
+          "local_origin": 2880,
+          "split": "validation",
+          "start": "2024-09-30T00:00:00+08:00"
+        }
+      ],
+      "time_range": {
+        "end_exclusive": "2024-10-01T00:00:00+08:00",
+        "start": "2024-08-01T00:00:00+08:00",
+        "timezone": "Asia/Singapore"
+      }
+    }
+  },
+  "fair_cost_carbon_pairing": {
+    "applies_to": "「同等服务下成本/碳更低」的配对差（公平收益）",
+    "conditions_all_required": [
+      "双方 episode 均完整运行 48 步并正常终止",
+      "双方 `service_qualified is True`（服务达标；未判定不合格）",
+      "双方四类物理违规均为零",
+      "双方 BESS 容量相同且初始储能量相同",
+      "双方各自终点 SOC 落在**环境现有**目标容差（`bess_soc_final_tolerance`）内",
+      "双方终点储能量之差不超过现有物理数值容差 `evaluation.metrics.PHYSICS_ABS_TOL`"
+    ],
+    "episode_unit": "现行正式评估单位是**独立的 48 步日 episode**：每次 reset 后队列与 SOC 重新开始，终点**只执行一次**既有尾段结算。这**不是**跨日连续库存实验。",
+    "not_allowed": [
+      "改 SOC、补充电或虚构货币化尾段成本来凑可比",
+      "用 `mixed_objective_cost`（含非货币罚项）冒充 SGD 成本",
+      "改物理 / 任务 / 尾段语义以得到公平结论"
+    ],
+    "on_failure": "任一条件不满足 ⇒ **不生成**「公平成本/碳收益」配对差；两侧成本 / 碳排与原因仍**完整保留**在报告中。",
+    "recorded_fields": [
+      "initial_soc",
+      "initial_energy_kwh",
+      "final_soc",
+      "final_energy_kwh",
+      "capacity_kwh",
+      "soc_target",
+      "soc_final_tolerance",
+      "terminal_soc_recovery_kwh",
+      "terminal_settlement_penalty"
+    ],
+    "service_qualified_semantics_unchanged": "`service_qualified` 原义保留；库存可比性是**另一个**字段（`inventory_comparable` / `fair_cost_carbon_pair_eligible`），**不得**把库存不合格混写成服务合格或服务不合格。",
+    "terminal_soc_recovery_is_diagnostic_only": "`terminal_soc_recovery_kwh` 是**尾段结算诊断量**，**不**冒充已发生的购电或 SGD；不得用它虚构货币化尾段成本。"
+  },
+  "formal_training_ready": false,
+  "methods": [
+    {
+      "blocking_reasons": [
+        "该方法的**冻结方法配置**尚未定稿（规则集合、动作映射与参数）",
+        "该方法**尚未实现**（评估适配器与可追溯运行入口）",
+        "尚无**可追溯运行证据**（run-id + manifest 三个来源 hash + 代码 revision + 动作来源）"
+      ],
+      "blocking_reasons_note": "本席位 `trains_ppo=false`：其阻塞项**只**涉及其自身的方法配置、实现与可追溯运行证据，**不**涉及 PPO 训练配置、512 批训练或 PPO checkpoint。",
+      "description": "fixed heuristic dispatch; no learning",
+      "explicitly_not_required": [
+        "PPO 训练批次（512 批 × seed）",
+        "21 维 PPO checkpoint"
+      ],
+      "has_training_seed": false,
+      "method_id": "rule_baseline",
+      "name_zh": "规则",
+      "required_artifacts": [
+        "冻结方法配置（该方法自身的超参数，**不含** PPO 训练参数）",
+        "可追溯运行记录（run-id + manifest 三个来源 hash + 代码 revision）",
+        "动作 / 求解来源（规则法：规则与动作映射；优化法：求解器、目标函数与可行性判定）"
+      ],
+      "runnable_now": false,
+      "seat_retained": true,
+      "status": "planned/not_runnable",
+      "trains_ppo": false
+    },
+    {
+      "blocking_reasons": [
+        "该方法的**冻结方法配置**尚未定稿（目标函数、约束与求解器设置）",
+        "该方法**尚未实现**（评估适配器与可追溯运行入口）",
+        "尚无**可追溯运行证据**（run-id + manifest 三个来源 hash + 代码 revision + 求解来源）"
+      ],
+      "blocking_reasons_note": "本席位 `trains_ppo=false`：其阻塞项**只**涉及其自身的方法配置、实现与可追溯运行证据，**不**涉及 PPO 训练配置、512 批训练或 PPO checkpoint。",
+      "description": "per-step rolling MILP, no PPO",
+      "explicitly_not_required": [
+        "PPO 训练批次（512 批 × seed）",
+        "21 维 PPO checkpoint"
+      ],
+      "has_training_seed": false,
+      "method_id": "independent_rolling_optimization",
+      "name_zh": "独立滚动优化",
+      "required_artifacts": [
+        "冻结方法配置（该方法自身的超参数，**不含** PPO 训练参数）",
+        "可追溯运行记录（run-id + manifest 三个来源 hash + 代码 revision）",
+        "动作 / 求解来源（规则法：规则与动作映射；优化法：求解器、目标函数与可行性判定）"
+      ],
+      "runnable_now": false,
+      "seat_retained": true,
+      "status": "planned/not_runnable",
+      "trains_ppo": false
+    },
+    {
+      "blocking_reasons": [
+        "尚无该方法自己的冻结训练配置与语义发布",
+        "尚无该方法已审核的新21维正式checkpoint与诊断证据"
+      ],
+      "description": "PPO with penalty objective, 21-dim contract",
+      "has_training_seed": true,
+      "method_id": "penalty_ppo",
+      "name_zh": "新 21 维惩罚 PPO",
+      "required_artifacts": [
+        "冻结方法配置（该方法自身的训练配置与 Lagrangian 参数）",
+        "正式训练 run（512 批 × 3 seed，**各自**按新 21 维契约训练）",
+        "已审核 checkpoint（21 维、contract-v9，且通过评估输入契约的来源校验）"
+      ],
+      "runnable_now": false,
+      "seat_retained": true,
+      "status": "planned/not_runnable",
+      "trains_ppo": true
+    },
+    {
+      "blocking_reasons": [
+        "尚无该方法自己的冻结训练配置与语义发布",
+        "尚无该方法已审核的新21维正式checkpoint与诊断证据"
+      ],
+      "description": "PPO + single-step corrector projection",
+      "has_training_seed": true,
+      "method_id": "safe_ppo_single_step_corrector",
+      "name_zh": "安全 PPO＋单步修正",
+      "required_artifacts": [
+        "冻结方法配置（该方法自身的训练配置与 Lagrangian 参数）",
+        "正式训练 run（512 批 × 3 seed，**各自**按新 21 维契约训练）",
+        "已审核 checkpoint（21 维、contract-v9，且通过评估输入契约的来源校验）"
+      ],
+      "runnable_now": false,
+      "seat_retained": true,
+      "status": "planned/not_runnable",
+      "trains_ppo": true
+    },
+    {
+      "blocking_reasons": [
+        "New source/asset family requires fresh host qualification"
+      ],
+      "description": "PPO + joint rolling-correction (本仓库当前已实现的 corrector 链)",
+      "has_training_seed": true,
+      "method_id": "safe_ppo_joint_rolling_corrector",
+      "name_zh": "安全 PPO＋联合滚动修正",
+      "required_artifacts": [
+        "冻结方法配置（该方法自身的训练配置与 Lagrangian 参数）",
+        "正式训练 run（512 批 × 3 seed，**各自**按新 21 维契约训练）",
+        "已审核 checkpoint（21 维、contract-v9，且通过评估输入契约的来源校验）"
+      ],
+      "runnable_now": false,
+      "seat_retained": true,
+      "status": "current_host_qualification_pending",
+      "trains_ppo": true
+    }
+  ],
+  "not_covered": [
+    "正式训练的放行（formal_training_ready 保持 false）",
+    "任何方法的具体超参数（未实现的方法不造参数）",
+    "validation/test 的任何真值、预测或评估结果",
+    "任何方法的训练性能结论（接线复现 ≠ 性能）"
+  ],
+  "note": "M6-P2b: unchanged experimental design; inventory training v2 binding",
+  "pairing": {
+    "baseline_pairing_rule": "规则法与独立滚动优化**没有训练 seed**，故在**同一 scenario_seed 下只运行一次**；该单次结果被三个 PPO 训练 seed 的配对**引用**（同一配对键），**不得计作三次独立基线运行**，也不得在分层里当作三个独立样本。",
+    "baseline_runs_once_per_scenario": true,
+    "failure_and_disqualification_retained": "失败 run、未评估方法与服务不合格 run **全部保留**，不从分母删除；服务不合格者完整报告任务/经济/碳/失败指标，但**不进入**「同等服务成本/碳更低」的配对差计算。",
+    "preregistered_scenario_seed": 0,
+    "primary_pairing_key": [
+      "split",
+      "episode_start",
+      "scenario_seed"
+    ],
+    "primary_pairing_key_note": "**场景种子**是共享场景的标识（任务流 / 初始队列与 SOC / 外生驱动 / 预测）。配对在**同一 scenario_seed** 下进行；训练 seed **不是**配对键。",
+    "sample_counting": "独立样本数 = scenario_seed × 评估日；PPO 侧另按训练 seed 分层。基线在同一 scenario_seed 重复出现的次数**不**增加独立样本数。",
+    "scenario_seed_role": "预登记主场景 `scenario_seed = 0`：同一评估日期下**所有方法**共享同一任务流、同一初始队列与 SOC、同一外生驱动与同一因果预测。",
+    "shared_per_pair": [
+      "同一评估日期与任务流",
+      "同一切分与初始队列/SOC",
+      "同一容量与外生驱动",
+      "同一 causal forecast",
+      "同一归一化参考值（refs_v4，冻结后不得按测试日重算）",
+      "同一环境种子"
+    ],
+    "training_seed_role": "PPO 的训练 seed `0/1/2` 只作**结果分层**（每层一个独立训练的策略），**不**进入配对键。"
+  },
+  "policy_observation": {
+    "appended_fields": [
+      "current_soc",
+      "target_soc",
+      "episode_remaining_fraction"
+    ],
+    "base_dimension": 520,
+    "dimension": 523,
+    "normalization": "declared physical fractions; refs_v4 unchanged",
+    "shared_by_all_methods": true,
+    "version": "terminal-state-observation-v1"
+  },
+  "release_readiness": {
+    "formal_env_ready": true,
+    "formal_training_ready": false
+  },
+  "scenario_freeze": {
+    "access_limit_source": "configs/frozen_refs/refs_v4.json::grid_power_limit_kW",
+    "capacity_and_normalization": {
+      "carbon_factor_ref": {
+        "method": "max",
+        "source_kind": "train_derived",
+        "unit": "kgCO2/kWh",
+        "value": 0.402
+      },
+      "carbon_ref": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "kgCO2",
+        "value": 15.0
+      },
+      "cost_ref": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "SGD",
+        "value": 60.0
+      },
+      "grid_power_limit_kW": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "kW",
+        "value": 18.0
+      },
+      "lambda_ref": {
+        "method": "b6_approved_main_expected_rate",
+        "source_kind": "declared_physical_scale",
+        "unit": "work-units/hour",
+        "value": 63.988
+      },
+      "peak_power_ref_kW": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "kW",
+        "value": 10.0
+      },
+      "peak_power_threshold_kW": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "kW",
+        "value": 18.0
+      },
+      "price_ref": {
+        "method": "max_abs",
+        "source_kind": "train_derived",
+        "unit": "SGD/kWh",
+        "value": 4.5
+      },
+      "pv_ref_kw": {
+        "method": "max",
+        "source_kind": "train_derived",
+        "unit": "kW",
+        "value": 350.9073696124661
+      },
+      "queue_capacity_ref": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "work-units",
+        "value": 6000.0
+      },
+      "queue_ref": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "work-units",
+        "value": 6000.0
+      },
+      "sla_penalty_ref": {
+        "method": "declared_physical_scale",
+        "source_kind": "declared_physical_scale",
+        "unit": "SGD",
+        "value": 50.0
+      },
+      "wind_ref_kw": {
+        "method": "max",
+        "source_kind": "train_derived",
+        "unit": "kW",
+        "value": 262.3178613166015
+      }
+    },
+    "service_standard": {
+      "end_leftover_work_fraction_max": 0.01,
+      "frozen": true,
+      "non_interruptible_interruption_max": 0,
+      "on_time_task_rate_min": 0.95,
+      "on_time_work_rate_min": 0.95,
+      "standard_id": "m6-service-standard-v1"
+    },
+    "task_and_deadline_rules": {
+      "approved_decision_id": "M1.3f-e-b-d",
+      "c_idc_base_work_per_hour": 485.64689687541835,
+      "delta_t_hours": 0.5,
+      "deterministic_algorithm": "n = smallest integer in [ceil(A/hi), floor(A/lo)] with ceil(A/n)..floor(A/n) within [lo,hi]; Hamilton split over n; fail closed beyond max_tasks_per_slot / max_growth_rounds",
+      "e_work_bounds": {
+        "w_max": 60.705862109427294,
+        "w_min": 9.712937937508368
+      },
+      "max_tasks_per_slot": 4,
+      "profile_order": [
+        "E_micro_inference",
+        "A_inference",
+        "B_rl_training",
+        "C_dl_training",
+        "D_preprocess"
+      ],
+      "profiles": {
+        "E_micro_inference": {
+          "deadline_steps": 2,
+          "duration_steps": 1,
+          "interruptible": false,
+          "load_range": [
+            0.04,
+            0.25
+          ],
+          "parallelizable": false,
+          "priority_range": [
+            2.6,
+            3.4
+          ],
+          "source": "modeled_scenario"
+        }
+      },
+      "seed_policy": "explicit per-episode seed; priority = f(split,origin,slot,ordinal,seed)",
+      "source": "data/manifest/m13g_arrival_mapper_v1.json",
+      "work_unit_scale": 1000000
+    },
+    "training_config_v1": {
+      "budgets": {
+        "business_budget": 0.0,
+        "business_budget_from_proposal": 1.0,
+        "business_budget_unit": "violation_task_steps (per transition mean)",
+        "carbon_budget": 1.0321066252723965,
+        "carbon_budget_from_proposal": 1.0,
+        "carbon_budget_unit": "kgCO2e (per transition mean)",
+        "qualified_proposals": [
+          1.0,
+          0.5,
+          0.25
+        ]
+      },
+      "calibration_run_id": "m13gci_calibration_after_f3r2",
+      "path": "configs/training/idc_training_config_v1.json",
+      "status": "frozen",
+      "version": "v1"
+    }
+  },
+  "schema": "m9-experiment-matrix-v5",
+  "sources": {
+    "env_release_v1": {
+      "logical_path": "configs/release/idc_formal_env_release_v1_a2_r62.json",
+      "sha256": "8a60222f9bde9fb82474d3a605226f24eb31b05d1fdbb9563efa213e822f5a92"
+    },
+    "formal_split_v5_test": {
+      "logical_path": "data/manifest/formal_splits_v5_a2_r62/test.json",
+      "sha256": "fe38e0d93ebf455ae87650898ff9e9f97fba12272b3ca287d5f60fa1602113b2"
+    },
+    "formal_split_v5_train": {
+      "logical_path": "data/manifest/formal_splits_v5_a2_r62/train.json",
+      "sha256": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2"
+    },
+    "formal_split_v5_validation": {
+      "logical_path": "data/manifest/formal_splits_v5_a2_r62/validation.json",
+      "sha256": "859d07fb3c1c7b8b90a6299fe44eeecb3333df801b4520f2d64a6d9ce4c7b07b"
+    },
+    "m13g_arrival_mapper_v1": {
+      "logical_path": "data/manifest/m13g_arrival_mapper_v1_a2_r62.json",
+      "sha256": "27944bf694feb68fad96f01eb70c7b59c278af320c44fdc5cc729550244bf67d"
+    },
+    "refs_v4": {
+      "logical_path": "configs/frozen_refs/refs_v4_a2_r62.json",
+      "sha256": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    },
+    "service_standard_module": {
+      "logical_path": "evaluation/service_standard.py",
+      "sha256": "05223db660e7d1b28db6716b6455d6e1d471748096b4fcebea7b2138fd3d0d15"
+    },
+    "training_config_v2": {
+      "logical_path": "configs/training/idc_training_config_v3_a2_r62.json",
+      "sha256": "cf6c0bbc3b4794c5ebc9d841f030a19c9e70438e1a235bf28b75ba7c846ffd03"
+    }
+  },
+  "split_freeze": {
+    "actual_origin_day_ratio": {
+      "test": 0.25205479452054796,
+      "train": 0.5808219178082191,
+      "validation": 0.16712328767123288
+    },
+    "non_overlapping_rows": true,
+    "per_split": {
+      "test": {
+        "candidate_origins": {
+          "end_exclusive": 4416,
+          "start": 0
+        },
+        "day_aligned_origin_days": 92,
+        "frequency": "30min",
+        "history_steps": 48,
+        "row_days": 92,
+        "split_rows": {
+          "count": 4416,
+          "end_exclusive": 17568,
+          "start": 13152
+        },
+        "time_range": {
+          "end_exclusive": "2025-01-01T00:00:00+08:00",
+          "start": "2024-10-01T00:00:00+08:00",
+          "timezone": "Asia/Singapore"
+        }
+      },
+      "train": {
+        "candidate_origins": {
+          "end_exclusive": 10224,
+          "start": 48
+        },
+        "day_aligned_origin_days": 212,
+        "frequency": "30min",
+        "history_steps": 48,
+        "row_days": 213,
+        "split_rows": {
+          "count": 10224,
+          "end_exclusive": 10224,
+          "start": 0
+        },
+        "time_range": {
+          "end_exclusive": "2024-08-01T00:00:00+08:00",
+          "start": "2024-01-01T00:00:00+08:00",
+          "timezone": "Asia/Singapore"
+        }
+      },
+      "validation": {
+        "candidate_origins": {
+          "end_exclusive": 2928,
+          "start": 0
+        },
+        "day_aligned_origin_days": 61,
+        "frequency": "30min",
+        "history_steps": 48,
+        "row_days": 61,
+        "split_rows": {
+          "count": 2928,
+          "end_exclusive": 13152,
+          "start": 10224
+        },
+        "time_range": {
+          "end_exclusive": "2024-10-01T00:00:00+08:00",
+          "start": "2024-08-01T00:00:00+08:00",
+          "timezone": "Asia/Singapore"
+        }
+      }
+    },
+    "planned_ratio_60_20_20": {
+      "test": 0.2,
+      "train": 0.6,
+      "validation": 0.2
+    },
+    "preserved": true,
+    "registered_deviation": {
+      "decision": "保留现有 v5 时间切分；不改 split、不为凑比例重切。",
+      "delta_vs_planned": {
+        "test": {
+          "actual_days": 92,
+          "delta_days": 19.0,
+          "planned_days": 73.0
+        },
+        "train": {
+          "actual_days": 212,
+          "delta_days": -7.0,
+          "planned_days": 219.0
+        },
+        "validation": {
+          "actual_days": 61,
+          "delta_days": -12.0,
+          "planned_days": 73.0
+        }
+      },
+      "summary": "实施计划（docs/IMPLEMENTATION_PLAN.md）写的是 60/20/20 连续时间切分；已冻结的 v5 实际是 212/61/92 个日对齐 origin（合计 365 日），比例为 58.08% / 16.71% / 25.21%。**本卡如实登记该差异，不重切数据、不声称已满足 60/20/20。**",
+      "train_day_aligned_origin_days": 212,
+      "train_rows_days": 213
+    },
+    "split_family": "formal_splits_v5"
+  },
+  "statistics": {
+    "block_days": 7,
+    "blocks": "按连续 7 日块；末尾不足 7 日的块**保留**并单独标注",
+    "do_not_tune_after_seeing_results": true,
+    "interval_method": "以连续 7 日块为重采样单位、训练 seed 分层的 95% 区间；样本不足时展示原始分布",
+    "primary_comparison": "同等服务下的购电费 SGD 与购电归属碳排 kgCO₂e **分列**，不合成加权总分",
+    "reported": [
+      "配对差",
+      "区间",
+      "逐 seed 值",
+      "服务合格率",
+      "失败率"
+    ],
+    "strata": "训练 seed（0/1/2）",
+    "thresholds_frozen": true
+  },
+  "status": "frozen_matrix",
+  "supersedes": {
+    "logical_path": "configs/experiments/m9_experiment_matrix_v3.json",
+    "sha256": "47e21a1c31549ea409dd323b05f1d7f09f0ab502d61d127e3980bdb8d164aa88"
+  },
+  "training_schedule": {
+    "batch_origin_list_digest": "a06941d7afa104a5ffdc94e326e460701f590bc96789d2c50d53b3260cea6f29",
+    "batch_origin_list_digest_scope": "[batch_index, slot, origin] 全部 2048 行的规范化 JSON 之 sha256",
+    "batch_origin_rule": "origin(b, s) = pool[(4*b + s) mod 212]，b ∈ [0,512)、s ∈ [0,4)；**三个训练 seed 共用同一预登记顺序**（环境与策略 RNG 仍按冻结配置分别派生）",
+    "batches_per_seed": 512,
+    "covers_all_pool_origins": true,
+    "episodes_per_batch": 4,
+    "episodes_total_per_seed": 2048,
+    "min_draws_per_origin": 9,
+    "not_the_controlled_short_run": "受控短跑使用的 24-origin 顺序（`controlled_origins()` 前 12 个）**不是**本表的顺序，不得冒充正式长训顺序。",
+    "origin_pool": [
+      48,
+      96,
+      144,
+      192,
+      240,
+      288,
+      336,
+      384,
+      432,
+      480,
+      528,
+      576,
+      624,
+      672,
+      720,
+      768,
+      816,
+      864,
+      912,
+      960,
+      1008,
+      1056,
+      1104,
+      1152,
+      1200,
+      1248,
+      1296,
+      1344,
+      1392,
+      1440,
+      1488,
+      1536,
+      1584,
+      1632,
+      1680,
+      1728,
+      1776,
+      1824,
+      1872,
+      1920,
+      1968,
+      2016,
+      2064,
+      2112,
+      2160,
+      2208,
+      2256,
+      2304,
+      2352,
+      2400,
+      2448,
+      2496,
+      2544,
+      2592,
+      2640,
+      2688,
+      2736,
+      2784,
+      2832,
+      2880,
+      2928,
+      2976,
+      3024,
+      3072,
+      3120,
+      3168,
+      3216,
+      3264,
+      3312,
+      3360,
+      3408,
+      3456,
+      3504,
+      3552,
+      3600,
+      3648,
+      3696,
+      3744,
+      3792,
+      3840,
+      3888,
+      3936,
+      3984,
+      4032,
+      4080,
+      4128,
+      4176,
+      4224,
+      4272,
+      4320,
+      4368,
+      4416,
+      4464,
+      4512,
+      4560,
+      4608,
+      4656,
+      4704,
+      4752,
+      4800,
+      4848,
+      4896,
+      4944,
+      4992,
+      5040,
+      5088,
+      5136,
+      5184,
+      5232,
+      5280,
+      5328,
+      5376,
+      5424,
+      5472,
+      5520,
+      5568,
+      5616,
+      5664,
+      5712,
+      5760,
+      5808,
+      5856,
+      5904,
+      5952,
+      6000,
+      6048,
+      6096,
+      6144,
+      6192,
+      6240,
+      6288,
+      6336,
+      6384,
+      6432,
+      6480,
+      6528,
+      6576,
+      6624,
+      6672,
+      6720,
+      6768,
+      6816,
+      6864,
+      6912,
+      6960,
+      7008,
+      7056,
+      7104,
+      7152,
+      7200,
+      7248,
+      7296,
+      7344,
+      7392,
+      7440,
+      7488,
+      7536,
+      7584,
+      7632,
+      7680,
+      7728,
+      7776,
+      7824,
+      7872,
+      7920,
+      7968,
+      8016,
+      8064,
+      8112,
+      8160,
+      8208,
+      8256,
+      8304,
+      8352,
+      8400,
+      8448,
+      8496,
+      8544,
+      8592,
+      8640,
+      8688,
+      8736,
+      8784,
+      8832,
+      8880,
+      8928,
+      8976,
+      9024,
+      9072,
+      9120,
+      9168,
+      9216,
+      9264,
+      9312,
+      9360,
+      9408,
+      9456,
+      9504,
+      9552,
+      9600,
+      9648,
+      9696,
+      9744,
+      9792,
+      9840,
+      9888,
+      9936,
+      9984,
+      10032,
+      10080,
+      10128,
+      10176
+    ],
+    "origin_pool_rule": "train split 内日对齐 origin：start = candidate_origins.start，step = 48，共 212 个（= day_aligned_origin_days.train）",
+    "origin_pool_size": 212,
+    "seed_derivation": {
+      "note": "环境构造种子 = master_seed + seed_offsets.{task,server,forecast}；策略采样 = master_seed + 0；minibatch 打乱 = master_seed + 100000",
+      "retained_from": "configs/training/idc_training_config_v1.json::training.scale.train_seeds",
+      "seed_offsets": {
+        "forecast": 300000,
+        "server": 1,
+        "task": 0
+      },
+      "train_seeds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "version": "v4"
+}

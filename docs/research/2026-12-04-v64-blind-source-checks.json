@@ -1,0 +1,41 @@
+{
+  "archive_2024_equals_original_emc": true,
+  "archive_2024_sha256": "3e86e162526e2c3f499571c607c9b4d414a1648ea3e96fae65461bfaaefd306a",
+  "archive_2024_crosscheck": "https://raw.githubusercontent.com/Wormsblink/SGelectric/38874d145fd9b0a80c426915ce9749db199edeb2/Historical%20Data/USEP_from_01-Jan-2024_to_31-Dec-2024.zip",
+  "archive_2025_sha256": "44969816d75bb2f60df91e68e3bfb7f9cca0cfd27982c13b4426d39ffa4fd8f5",
+  "monthly_results": {
+    "2025-02": {
+      "half_hours": 1344,
+      "mean_sgd_mwh": 108.88389880952383
+    },
+    "2025-03": {
+      "half_hours": 1488,
+      "mean_sgd_mwh": 107.18075268817203
+    }
+  },
+  "verified_calendars": 54,
+  "input_index_sha256": "c9a96d38a7389ae6e4f84fa2e740dba10e25bfd69026aa9298a672bf7c603cc5",
+  "raw_data_filenames": {
+    "price": "data/raw/v64_blind_2025/USEP_2025.zip",
+    "weather": "data/raw/v64_blind_2025/era5.csv",
+    "load": "data/raw/singapore_2024/sasea_demand_2024.zip"
+  },
+  "weather_url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.3521&longitude=103.8198&start_date=2025-02-01&end_date=2025-03-28&hourly=temperature_2m,wind_speed_10m,shortwave_radiation&timezone=Asia%2FSingapore&wind_speed_unit=ms&models=era5&format=csv",
+  "forecast_qa": {
+    "signed_training_date": "2024-01-02",
+    "matching_forecasts": 6,
+    "matching_actual_series": 5,
+    "maximum_allowed_absolute_error": 1e-10,
+    "blind_day": "2025-02-02",
+    "intervention": "add 5 to every current-day price, temperature, GHI and wind-speed value while retaining all earlier evidence",
+    "unchanged_forecast_arrays": 6,
+    "unchanged_arrival_ledger": true
+  },
+  "local_dataset": "runs/v64_blind_inputs25/market_weather.parquet",
+  "independent_build_check": {
+    "matching_daily_content_sha256": 54,
+    "same_day_count": 54,
+    "matching_serialized_pickle_sha256": 0,
+    "note": "Each reconstructed day has the original signed model inputs and task content. Use the preserved original index and pickle bytes for the byte-locked frozen replay."
+  }
+}

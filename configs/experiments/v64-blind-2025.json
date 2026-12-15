@@ -1,0 +1,61 @@
+{
+  "version": "V6.4",
+  "scope": "unseen-year blind evaluation; no PPO updates or model selection",
+  "timezone": "Asia/Singapore",
+  "year": 2025,
+  "history_start": "2025-02-01",
+  "start_dates": [
+    "2025-02-02",
+    "2025-02-08",
+    "2025-02-14",
+    "2025-02-20",
+    "2025-02-26",
+    "2025-03-04",
+    "2025-03-10",
+    "2025-03-16",
+    "2025-03-22"
+  ],
+  "last_settlement_date": "2025-03-27",
+  "selection": "First complete consecutive months after the 2024 fitting year in the original SASEA archive. January contains 672 missing half-hours. February and March have unique complete demand timestamps. No selection by prices, solar or policy outcomes.",
+  "r6_sha256": "af8bf4a078ce1ed75b6d9ecbf9a7ef9b13141ef405d80fc01fef5b2db5ebc65c",
+  "arms": [
+    "joint_rule",
+    "R6",
+    "battery0",
+    "joint0",
+    "battery1",
+    "joint1"
+  ],
+  "control_days": 4,
+  "settlement_days": 2,
+  "scenario": "pv60_surplus",
+  "battery_only": "Same final battery head, closed loop with observed state and fixed full compute gate. EDF ties, maximum currently legal job grade, same delivery, placement and battery constraints as V6.4.",
+  "comparison": "Pair each joint policy with joint_rule, native R6 and its own battery-only arm. Report all arms and task failures; only matched delivered work and final queues qualify for paired savings. Use PV spill, and high-price grid purchase, of the comparison arm to define common slots for task and PV meters.",
+  "frozen_inputs": "Original 2024 B6 48-slot time-of-day workload expectation, forecast policy, correction, normalization refs, partition and carbon factor; independent dated realized workload drawn with preregistered workload RNG. All methods share one realized calendar.",
+  "source_requirements": {
+    "price": "EMC final half-hour USEP in SGD/MWh, converted to SGD/kWh",
+    "system_load": "SASEA raw Singapore half-hour actual demand from existing original archive",
+    "weather": "Open-Meteo ERA5 at original Singapore point and hourly conventions; upstream hourly GHI must align with original preceding-hour rule",
+    "pv": "Original PV physics and PV60 nameplate. National metered IGS is not an on-site PV signal."
+  },
+  "primary": "Aggregate grid bill difference on exact same-job and both 50 kWh endpoints. Report all windows incl. failures, matched count, carbon, high/low work, baseline-spill and high-grid work.",
+  "workload_seed": 20250201,
+  "run": "v64_test_blind_2025_s01",
+  "split": "test",
+  "complete_steps": 1000128,
+  "execution_seed": 202646,
+  "checkpoint_sha256": {
+    "0": "1e19fd917598d55cd1d4497494c8db3dcbcddce559f620e4a9726d7908a4820b",
+    "1": "ff4dc925bfe33bde09a6a7a4edefe117d11ab2a935b1c69eab6921f512c2d265"
+  },
+  "raw_sha256": {
+    "price": "44969816d75bb2f60df91e68e3bfb7f9cca0cfd27982c13b4426d39ffa4fd8f5",
+    "weather": "e557b72cab683901a646b876c0e7d53616fb9ddc4b8d6cf3bcbfbc4f52096199",
+    "load": "1264e192171c36fb86a580974c5b0ae64b41917ab7c2330e369f1791532c3e89"
+  },
+  "price_archive_url": "https://github.com/Wormsblink/SGelectric/blob/38874d145fd9b0a80c426915ce9749db199edeb2/Historical%20Data/USEP_from_01-Jan-2025_to_31-Dec-2025.zip",
+  "validation_monthly_mean_sgd_mwh": {
+    "2025-02": 108.88,
+    "2025-03": 107.18
+  }
+}

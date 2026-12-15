@@ -1,0 +1,34 @@
+{
+  "approved_decision_id": "M1.3g-f-b-a",
+  "binds": {
+    "formal_split_v5_test": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/test.json",
+      "sha256": "fe38e0d93ebf455ae87650898ff9e9f97fba12272b3ca287d5f60fa1602113b2"
+    },
+    "formal_split_v5_train": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/train.json",
+      "sha256": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2"
+    },
+    "formal_split_v5_validation": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/validation.json",
+      "sha256": "859d07fb3c1c7b8b90a6299fe44eeecb3333df801b4520f2d64a6d9ce4c7b07b"
+    },
+    "frozen_refs_v4": {
+      "path": "configs/frozen_refs/refs_v4_a2_r62.json",
+      "sha256": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    },
+    "m13g_arrival_mapper_v1": {
+      "path": "data/manifest/m13g_arrival_mapper_v1_a2_r62.json",
+      "sha256": "27944bf694feb68fad96f01eb70c7b59c278af320c44fdc5cc729550244bf67d"
+    }
+  },
+  "contract_version": "contract-v9",
+  "note": "formal env 的独立发布批准（方案 B）。v5 的 readiness 保持 both-false 且字节不变；本产物不覆盖 v5 的任何字节。formal_training_ready=false 表示训练仍未放行。",
+  "readiness": {
+    "formal_env_ready": true,
+    "formal_training_ready": false
+  },
+  "release_revision": "d28488df23af568ce14f91467794c8ba4eadf77c",
+  "schema": "idc-formal-env-release-v1-a2-r62",
+  "supersedes": null
+}

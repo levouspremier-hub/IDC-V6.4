@@ -1,0 +1,16 @@
+{
+  "tolerance": 1e-07,
+  "n": 360,
+  "originals": 264,
+  "slots": 103680,
+  "original_slots": 76032,
+  "max_residual": 7.105427357601002e-15,
+  "max_work_error": 2.842170943040401e-14,
+  "total_unserved": 4.618527782440651e-14,
+  "max_window_unserved": 5.329070518200751e-15,
+  "originals_matching": 255,
+  "policies_matching": 240,
+  "milp_meter_differences": 9,
+  "milp_bill_differences": 7,
+  "max_milp_bill_diff": 0.0399391536004714
+}

@@ -1,0 +1,47 @@
+{
+  "split": "test",
+  "run": "v64_test_frozen_s01_20261204",
+  "complete_steps": 1000128,
+  "start_days": [
+    1,
+    7,
+    13,
+    19,
+    25,
+    31,
+    37,
+    43,
+    49,
+    55,
+    61,
+    67,
+    73,
+    79,
+    85
+  ],
+  "window_days": 6,
+  "controlled_days": 4,
+  "execution_seed": 202646,
+  "scenario": "pv60_surplus",
+  "openings": "Consecutive fixed-policy opening history, all jobs carried. Start at the registered initial inventory, close at 50 kWh before each new window. Four active days and two common settlement days for every arm.",
+  "arms": [
+    "joint_rule",
+    "R6",
+    "battery0",
+    "joint0",
+    "battery1",
+    "joint1"
+  ],
+  "battery_only": "Same final battery head, closed loop with observed state and fixed full compute gate. EDF ties, maximum currently legal job grade, same delivery, placement and battery constraints as V6.4.",
+  "comparison": "Pair each joint policy with joint_rule, native R6 and its own battery-only arm. Report all arms and task failures; only matched delivered work and final queues qualify for paired savings. Use PV spill, and high-price grid purchase, of the comparison arm to define common slots for task and PV meters.",
+  "history": "Calendar held out from V6.4 fitting. Test days 1-72 used in previous R6 development confirmation and 73-90 in deadline-repair confirmation. No project-wide untouched six-day block in the registered test split.",
+  "checkpoint_sha256": {
+    "0": "1e19fd917598d55cd1d4497494c8db3dcbcddce559f620e4a9726d7908a4820b",
+    "1": "ff4dc925bfe33bde09a6a7a4edefe117d11ab2a935b1c69eab6921f512c2d265"
+  },
+  "r6_sha256": "af8bf4a078ce1ed75b6d9ecbf9a7ef9b13141ef405d80fc01fef5b2db5ebc65c",
+  "input_index_sha256": [
+    "b26a790e35483037e71a1944e3ae41b70f7185d014f1104747b2107a74499a51",
+    "f7e7709b5d9a498e582fb8d20059d8366c27ce75b24315f445f3a0719f5cf829"
+  ]
+}

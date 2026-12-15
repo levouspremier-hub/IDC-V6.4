@@ -1,0 +1,20 @@
+{
+  "version": "R6.2",
+  "reference_run": "task_booked42_final_s0",
+  "reference_checkpoint": "retained.pt",
+  "reference_sha256": "f7181027155b824d4cdce879676e476d9c5ce92a4f674441fed9390d22fb5b3d",
+  "reference_seed": 0,
+  "replication_seed": 2,
+  "base_revision": "81e93fac",
+  "fresh_run": "r62_replica_s2_fresh",
+  "million_run": "r62_replica_s2_million",
+  "final_run": "r62_replica_s2_final",
+  "actor_steps": 1000128,
+  "compute_epochs": 100,
+  "booked_setting": [7, 0],
+  "precise_terminal_meter": true,
+  "calendar_receipt": "docs/research/2026-11-21-task-shift-targets.json",
+  "bill_target_percent": 3.0,
+  "carbon_target_percent": 1.0,
+  "primary_groups": ["history", "fresh", "all"]
+}

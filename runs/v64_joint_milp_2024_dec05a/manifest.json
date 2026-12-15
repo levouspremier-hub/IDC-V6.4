@@ -1,0 +1,11 @@
+{
+  "run_id": "v64_joint_milp_2024_dec05a",
+  "revision": "18794c2119b67d5698cb17243410130935aced0f",
+  "dependency_lock_hash": "8e6bd4a67311b32b2369b2f2b9c1fc8780214b59c452982ecddd2cf9cbe51e0a",
+  "data_hash": "77223f872c0dc1584456d2b29a22ab852eaaaafd63fe8d3ff2880fc715a422c2",
+  "scenario_hash": "dc3e6e8438c76138a533699ce251bf5931da2730ead26590f5ffacb5f8c5276c",
+  "seed": 202646,
+  "command": "python -m scripts.evaluate_v64_joint_milp --year 2024 --tag dec05a",
+  "status": "success",
+  "failure_classification": null
+}

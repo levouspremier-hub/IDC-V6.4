@@ -1,0 +1,36 @@
+{
+  "version": "v6.0",
+  "model": "R6",
+  "seed": 0,
+  "scenario": "pv60_surplus",
+  "main_steps": 1000128,
+  "protocol": "pv60-causal-storage-wait-service-v2",
+  "source_run": "/srv/idc/training/storage-fresh-million16/runs/pv60_storage_wait_fresh_1m_s0_20261116",
+  "training_revision": "239ea9248b126e5ebf8a73cfc7c56f172c2b53ca",
+  "host_backup": "/srv/idc/training/model-backups/v6.0/R6",
+  "copies": {
+    "R6.pt": {
+      "bytes": 1018221,
+      "sha256": "af8bf4a078ce1ed75b6d9ecbf9a7ef9b13141ef405d80fc01fef5b2db5ebc65c"
+    },
+    "registration.json": {
+      "bytes": 25514,
+      "sha256": "d5c0c9c1fa6d3e7b1d84abb99fec7b68488ae586e645a8d64154172bf7aabb90"
+    },
+    "training-and-audit.tar": {
+      "bytes": 3187998720,
+      "sha256": "58325e3870c7e248912aa8ebdb7e72b26b4f135992a547a75466f0f952c86bd0"
+    },
+    "training-manifest.json": {
+      "bytes": 631,
+      "sha256": "b97041ca59258409942a9a14ec861bf43c2c9777fb31c3ded23f6e1bf2ceffbe"
+    },
+    "v6.0.yaml": {
+      "bytes": 26244,
+      "sha256": "00f4453253fc930403612f5dcfbe06047ddfd6878b89249a8c5023df413c3bc8"
+    }
+  },
+  "report_sha256": "122b9e447ebe1e8b8e382f265eb5e7fa9ce7037c871a74696e877a08e5abfbdc",
+  "audit_sha256": "4a093a335f823e99a7174fa6a8c295fc49bcb7777a5bcd61a52e7918d0e3dbc8",
+  "tar_members": 24852
+}

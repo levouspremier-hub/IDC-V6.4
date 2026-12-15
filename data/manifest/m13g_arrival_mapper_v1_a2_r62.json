@@ -1,0 +1,219 @@
+{
+  "abs_tol_work": 1e-09,
+  "approved_decision_id": "HO-user-approved-2026-10-23-A2",
+  "approved_parameters": {
+    "abs_tol_work": 1e-09,
+    "deadline_hours": 1.0,
+    "duration_hours": 0.5,
+    "expansion": "independent_cohort_subjobs_preserve_ABCD_and_aggregate",
+    "interruptible": false,
+    "load_range": [
+      0.04,
+      0.25
+    ],
+    "max_growth_rounds": 4,
+    "max_tasks_per_slot": 4,
+    "parallelizable": false,
+    "priority_range": [
+      2.6,
+      3.4
+    ],
+    "profile_name": "E_micro_inference",
+    "profile_order": [
+      "E_micro_inference",
+      "A_inference",
+      "B_rl_training",
+      "C_dl_training",
+      "D_preprocess"
+    ],
+    "rel_tol_work": 1e-12,
+    "source": "modeled_scenario",
+    "work_unit_scale": 1000000
+  },
+  "c_idc_base_work_per_hour": 485.64689687541835,
+  "cohort_service_version": "original-cohort-service-v1",
+  "contract_version": "contract-v9",
+  "delta_t_hours": 0.5,
+  "deterministic_algorithm": "current hi is frozen hardware two-step single-group bound; n = largest integer in [ceil(A/hi), min(4,floor(A/lo))] with ceil(A/n)..floor(A/n) within [lo,hi]; Hamilton split over n; fail closed beyond max_tasks_per_slot / max_growth_rounds",
+  "e_work_bounds": {
+    "w_max": 60.705862109427294,
+    "w_min": 9.712937937508368
+  },
+  "frozen_at_utc": "2026-11-07T18:41:31+00:00",
+  "max_growth_rounds": 4,
+  "max_tasks_per_slot": 4,
+  "note": "HI批准的独立子作业cohort mapper；单组必要界不等于共同可行。realized aggregate 是**唯一**任务账本输入；forecast 只作对照。参数仅供本卡读取，不在此处重新选择。",
+  "profile_order": [
+    "E_micro_inference",
+    "A_inference",
+    "B_rl_training",
+    "C_dl_training",
+    "D_preprocess"
+  ],
+  "profiles": {
+    "E_micro_inference": {
+      "deadline_steps": 2,
+      "duration_steps": 1,
+      "interruptible": false,
+      "load_range": [
+        0.04,
+        0.25
+      ],
+      "parallelizable": false,
+      "priority_range": [
+        2.6,
+        3.4
+      ],
+      "source": "modeled_scenario"
+    }
+  },
+  "rel_tol_work": 1e-12,
+  "schema": "idc-arrival-cohort-mapper-v3",
+  "seed_policy": "explicit per-episode seed; priority = f(split,origin,slot,ordinal,seed)",
+  "source_revision": "d28488df23af568ce14f91467794c8ba4eadf77c",
+  "sources": {
+    "b6_intensity_policy": {
+      "path": "data/manifest/m13f_arrival_intensity_policy_v1.json",
+      "sha256": "7066a0e127bc28f6a56ad4e62810c34536e1eb13b3c3c134baa3a1e6c4bca251"
+    },
+    "exogenous_v3_parquet": {
+      "path": "data/processed/singapore_2024/exogenous_drivers_v3.parquet",
+      "sha256": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612"
+    },
+    "forecast_policy_v3": {
+      "path": "data/manifest/singapore_2024_forecast_policy_v3_a2_r62.json",
+      "sha256": "17aba27b61e1bb458ed385f6dfdd850d800fb38215b8c2e569a624e0631643c8"
+    },
+    "formal_split_v5_test": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/test.json",
+      "sha256": "fe38e0d93ebf455ae87650898ff9e9f97fba12272b3ca287d5f60fa1602113b2"
+    },
+    "formal_split_v5_train": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/train.json",
+      "sha256": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2"
+    },
+    "formal_split_v5_validation": {
+      "path": "data/manifest/formal_splits_v5_a2_r62/validation.json",
+      "sha256": "859d07fb3c1c7b8b90a6299fe44eeecb3333df801b4520f2d64a6d9ce4c7b07b"
+    },
+    "frozen_refs_v4": {
+      "path": "configs/frozen_refs/refs_v4_a2_r62.json",
+      "sha256": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    }
+  },
+  "task_partition": {
+    "approval": "HO-user-approved-2026-10-23-A2",
+    "deadline_steps": 2,
+    "duration_steps": 1,
+    "group_capacities": [
+      [
+        10.706640845696876,
+        11.763164192403284,
+        10.46470509052142,
+        8.800487238686117,
+        11.699407605157045,
+        10.047479407607547,
+        10.054444422332665,
+        11.265151038510892,
+        8.239610178924783,
+        11.598133595596385,
+        10.916434530016287,
+        11.435484707774007,
+        8.458081295100676,
+        11.51182080567265,
+        8.456619630286003,
+        7.907763086817564,
+        11.776134871435351,
+        11.806417480888342,
+        11.882685482082904,
+        9.859548596793951
+      ],
+      [
+        11.961200549833215,
+        10.568584692012937,
+        11.646780629032907,
+        9.99028027458624,
+        10.962590659149868,
+        9.19512687324655,
+        10.114142519618818,
+        8.581116955095073,
+        8.003518010092384,
+        7.693020649604844,
+        11.009747381929948,
+        9.782153104407781,
+        11.98867073546588,
+        11.675916023461399,
+        9.425475672404081,
+        12.368393848526114,
+        10.460310055391824,
+        11.329416571076491,
+        9.535971792398035,
+        8.480849559841358
+      ],
+      [
+        11.649434371371562,
+        10.788261054366217,
+        10.913994539301754,
+        11.600378750852677,
+        9.64286452149231,
+        11.293527305774596,
+        11.892400923331271,
+        8.011599609610371,
+        11.748841687330769,
+        9.469636663161676,
+        9.898419617561375,
+        8.231672848790991,
+        10.992131724735469,
+        8.959893079939254,
+        11.855695748967946,
+        8.876871884740385,
+        10.309048593654452,
+        9.498281105652266,
+        10.564547459512196,
+        8.483196198860618
+      ]
+    ],
+    "lower_micro": 9712938,
+    "max_tasks_per_slot": 4,
+    "original_upper_micro": 60705862,
+    "profile_capacity_ref": 485.64689687541835,
+    "selection_rule": "largest-feasible-count-hamilton-v1",
+    "server_seeds": [
+      1,
+      2,
+      3
+    ],
+    "source_hashes": [
+      [
+        "scenario/task_partition.py",
+        "c924d85694519589ea3f4bb69bf852f47c260f686c42bce259fc2a3fe709b1a0"
+      ],
+      [
+        "idc_model/power_model.py",
+        "8c3f66df3f6ae9d7f691dc54285436f2702cf3e510a20a8e023e195fafad7ee8"
+      ],
+      [
+        "idc_model/task_model.py",
+        "30bd7bf27add871176d446a752bb78316aef303b68f8e5b7d636bb25ab8aec7d"
+      ],
+      [
+        "envs/idc_price_env.py",
+        "e4457e1779b58929a0af27d73abef6427ce00fa701dedebaccf5f81a0c475093"
+      ],
+      [
+        "safe_rl_v2/formal_train_loop.py",
+        "39b54ac15adb3a0d19780f7522fbb59d003fc789789fd2e4e2e1b014196332ab"
+      ]
+    ],
+    "upper_micro": 23765370,
+    "version": "independent-cohort-sharding-v2",
+    "work_unit_scale": 1000000
+  },
+  "units": {
+    "c_idc_base": "work-unit/hour",
+    "delta_t_hours": "hour",
+    "micro": "work-unit x 1e-6",
+    "work": "work-unit"
+  },
+  "work_unit_scale": 1000000
+}

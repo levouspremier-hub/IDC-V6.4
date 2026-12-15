@@ -1,0 +1,110 @@
+{
+  "abs_tol_work": 1e-09,
+  "approved_decision_id": "M1.3f-e-b-d",
+  "approved_parameters": {
+    "abs_tol_work": 1e-09,
+    "deadline_hours": 1.0,
+    "duration_hours": 0.5,
+    "expansion": "new_profile_do_not_modify_ABCD",
+    "interruptible": false,
+    "load_range": [
+      0.04,
+      0.25
+    ],
+    "max_growth_rounds": 4,
+    "max_tasks_per_slot": 4,
+    "parallelizable": false,
+    "priority_range": [
+      2.6,
+      3.4
+    ],
+    "profile_name": "E_micro_inference",
+    "profile_order": [
+      "E_micro_inference",
+      "A_inference",
+      "B_rl_training",
+      "C_dl_training",
+      "D_preprocess"
+    ],
+    "rel_tol_work": 1e-12,
+    "source": "modeled_scenario",
+    "work_unit_scale": 1000000
+  },
+  "c_idc_base_work_per_hour": 485.64689687541835,
+  "contract_version": "contract-v9",
+  "delta_t_hours": 0.5,
+  "deterministic_algorithm": "n = smallest integer in [ceil(A/hi), floor(A/lo)] with ceil(A/n)..floor(A/n) within [lo,hi]; Hamilton split over n; fail closed beyond max_tasks_per_slot / max_growth_rounds",
+  "e_work_bounds": {
+    "w_max": 60.705862109427294,
+    "w_min": 9.712937937508368
+  },
+  "frozen_at_utc": "2026-09-19T17:15:19+00:00",
+  "max_growth_rounds": 4,
+  "max_tasks_per_slot": 4,
+  "note": "B6 arrival-to-Task 确定性 mapper 的冻结参数（Route-A 人工签核）。realized aggregate 是**唯一**任务账本输入；forecast 只作对照。参数仅供本卡读取，不在此处重新选择。",
+  "profile_order": [
+    "E_micro_inference",
+    "A_inference",
+    "B_rl_training",
+    "C_dl_training",
+    "D_preprocess"
+  ],
+  "profiles": {
+    "E_micro_inference": {
+      "deadline_steps": 2,
+      "duration_steps": 1,
+      "interruptible": false,
+      "load_range": [
+        0.04,
+        0.25
+      ],
+      "parallelizable": false,
+      "priority_range": [
+        2.6,
+        3.4
+      ],
+      "source": "modeled_scenario"
+    }
+  },
+  "rel_tol_work": 1e-12,
+  "schema": "m1.3g-e-b-arrival-mapper-v1",
+  "seed_policy": "explicit per-episode seed; priority = f(split,origin,slot,ordinal,seed)",
+  "source_revision": "a806599080bfd43796ba3c2ad696a19e2ba28f42",
+  "sources": {
+    "b6_intensity_policy": {
+      "path": "data/manifest/m13f_arrival_intensity_policy_v1.json",
+      "sha256": "7066a0e127bc28f6a56ad4e62810c34536e1eb13b3c3c134baa3a1e6c4bca251"
+    },
+    "exogenous_v3_parquet": {
+      "path": "data/processed/singapore_2024/exogenous_drivers_v3.parquet",
+      "sha256": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612"
+    },
+    "forecast_policy_v3": {
+      "path": "data/manifest/singapore_2024_forecast_policy_v3.json",
+      "sha256": "23863ea44b3a882449f8930370b1e02182f5467e4c4d52acbfadaf675acfe754"
+    },
+    "formal_split_v5_test": {
+      "path": "data/manifest/formal_splits_v5/test.json",
+      "sha256": "76c6bb79446fbbc5dd1566c4e617d6b0d746f2ae87caa2eb26a6a18b853a827f"
+    },
+    "formal_split_v5_train": {
+      "path": "data/manifest/formal_splits_v5/train.json",
+      "sha256": "077e0ea21725f9e42be40f774217b385fd2eed4cf99ff6658ba85725a1571865"
+    },
+    "formal_split_v5_validation": {
+      "path": "data/manifest/formal_splits_v5/validation.json",
+      "sha256": "ac1c50db28a8d6376513c6a2e6023cd7e45eaa6f4b8ad34f2b474a55a55d9933"
+    },
+    "frozen_refs_v4": {
+      "path": "configs/frozen_refs/refs_v4.json",
+      "sha256": "0889dcae5d896963301b3f645fdb3ceab0584105b01b990f009f957625a9b7c8"
+    }
+  },
+  "units": {
+    "c_idc_base": "work-unit/hour",
+    "delta_t_hours": "hour",
+    "micro": "work-unit x 1e-6",
+    "work": "work-unit"
+  },
+  "work_unit_scale": 1000000
+}

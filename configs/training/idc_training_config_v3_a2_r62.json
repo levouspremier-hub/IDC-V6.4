@@ -1,0 +1,255 @@
+{
+  "asset_rebinding": {
+    "current_hashes": {
+      "canonical_parquet": "dec76ea2e947f63d086767f443edbef5725cdfed7458a047ebba0ec7d70fddcd",
+      "env_release_v1": "8a60222f9bde9fb82474d3a605226f24eb31b05d1fdbb9563efa213e822f5a92",
+      "exogenous_v3_parquet": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612",
+      "formal_split_v5_train": "1446dbe1d1eaf8484d9f97150987e5680ca075302409b8cfdc1ea3368c1aecd2",
+      "m13g_arrival_mapper_v1": "27944bf694feb68fad96f01eb70c7b59c278af320c44fdc5cc729550244bf67d",
+      "refs_v4": "b3677ac0fc78e33926259495caf7fdd7f31b6bccfb0841a4e78d5edf122c2eeb"
+    },
+    "family": "idc-assets-20261028-a2-r62",
+    "formal_training_ready": false,
+    "inherited_config_path": "configs/training/idc_training_config_v2_r5.json",
+    "inherited_config_sha256": "31e1ce5b83e0fb75e41f150c7079d64d0907ccddd823ea9313bf03c4239b0e39",
+    "measurement_scope": "historical train calibration; never current execution qualification",
+    "predecessor_registry_path": "configs/release/idc_asset_predecessors_a2_r62.json",
+    "predecessor_registry_sha256": "9b30913faf7a7faecc8c4e1884a907c7890a31342c9c67bf3856c3654fe04460",
+    "schema": "idc-asset-rebinding-v1"
+  },
+  "calibration": {
+    "asset_hashes": {
+      "canonical_parquet": "dec76ea2e947f63d086767f443edbef5725cdfed7458a047ebba0ec7d70fddcd",
+      "env_release_v1": "f86e6f0f163f86655c747b245960e38efd744b9a69f30283831f89e1416f556f",
+      "exogenous_v3_parquet": "07b648f0a15db1d8c39838e3e501dafa2f9956155489702e3379cdb775858612",
+      "formal_split_v5_train": "077e0ea21725f9e42be40f774217b385fd2eed4cf99ff6658ba85725a1571865",
+      "m13g_arrival_mapper_v1": "ef401999ce9f43d0f03d31e4a96de5867581eac3d8d007a29054a7f97f4fb371",
+      "refs_v4": "0889dcae5d896963301b3f645fdb3ceab0584105b01b990f009f957625a9b7c8"
+    },
+    "command": "python -m scripts.m6p2b_inventory_repair --phase calibrate --run-id m6p2b_calibration_v2_r5_retry1",
+    "origins": [
+      48,
+      480,
+      912,
+      1344,
+      1776,
+      2208,
+      2688,
+      3120,
+      3552,
+      3984,
+      4416,
+      4848,
+      5328,
+      5760,
+      6192,
+      6624,
+      7056,
+      7488,
+      7968,
+      8400,
+      8832,
+      9264,
+      9696,
+      10176
+    ],
+    "run_id": "m6p2b_calibration_v2_r5_retry1",
+    "run_manifest_path": "runs/m6p2b_calibration_v2_r5_retry1/manifest.json",
+    "run_manifest_sha256": "f1c678fba79ccd6f3466ca127e1396d07b38eb81d9beecfc97765963ce285ebf",
+    "run_report_path": "runs/m6p2b_calibration_v2_r5_retry1/report.json",
+    "run_report_sha256": "0702a47e5cc81e51565da86b444b0ccd314b372b8ab49c2154615371a78304f6",
+    "split": "train"
+  },
+  "configuration_revision": "r7_asset_rebind_P2",
+  "frozen_decision": {
+    "card": "M6-P2b",
+    "service_standard_frozen": true,
+    "service_standard_id": "m6-service-standard-v1",
+    "service_standard_note": "四项服务资格阈值由 M6-P1-F5 冻结为 m6-service-standard-v1；本文件只**引用**其 ID 与数值，不重新定义判定口径。",
+    "service_standard_thresholds": {
+      "end_leftover_work_fraction_max": 0.01,
+      "non_interruptible_interruption_max": 0,
+      "on_time_task_rate_min": 0.95,
+      "on_time_work_rate_min": 0.95
+    }
+  },
+  "inventory_acceptance": {
+    "fair_pairing_terminal_difference_kwh_max": 1e-06,
+    "known_service_and_inventory_share_feasible_domain": true,
+    "planner_consistency_loss_blocks": true,
+    "unexplained_gap_blocks": true,
+    "unproven_reachability_blocks": true,
+    "version": "inventory-progress-audit-v1"
+  },
+  "note": "M6-P2b train-only calibration; common SGD and potential stability shaping",
+  "policy_probability_adoption": {
+    "approval": "P2-user-approved-2026-10-24",
+    "historical_calibration_covers_new_probability_measure": false,
+    "legacy_probability_records_accepted": false
+  },
+  "reward_repair": {
+    "coefficient_basis": "same marginal reward per SGD; original cost/carbon/service terms",
+    "equivalent_weight": 0.0016666666666666668,
+    "evidence_path": "runs/m6p2b_reward_counterfactual_v2_r3/report.json",
+    "evidence_sha256": "72cf0cc0d06db7d8dc7e1d8b391a7acd0268abd5f25d2caa0286c5150a19a278",
+    "formula": "r_degradation = -(reward_cost_weight / cost_ref) * degradation_SGD",
+    "frozen_refs_unchanged": true,
+    "version": "common-sgd-degradation-v1"
+  },
+  "reward_semantics": "common-sgd-potential-smooth-v1",
+  "reward_shaping": {
+    "action_weight": 0.03,
+    "coefficient_basis": "existing weights; shaping discounted return is -Phi(initial)",
+    "formula": "r_common - r_load_smooth - r_action_smooth + gamma*Phi(next)-Phi(state)",
+    "gamma": 0.99498743710662,
+    "load_weight": 0.05,
+    "potential": "-w_load*mean(abs(prev_loads-base_load))-w_action*mean(abs(prev_exec))",
+    "terminal_potential": 0.0,
+    "train_evidence": [
+      {
+        "path": "runs/m6p2b_reward_counterfactual_v2_r4_final/report.json",
+        "sha256": "7ccf4098ab0720b4fa836733e9fecd3a00f6b2e4a290b0e344a920a5823cdc74"
+      },
+      {
+        "path": "runs/m6p2b_storage_state_probe_v2_r4/report.json",
+        "sha256": "c8a5470fceffa14d8b39527a0d28f0982d0bafb979c5aa73c888d076bb4ba232"
+      }
+    ],
+    "version": "common-sgd-potential-smooth-v1"
+  },
+  "schema": "idc-training-config-v3",
+  "service_temperature_reserve": {
+    "evidence_path": "runs/m6p2b_temperature_calibration_v2_r1/report.json",
+    "evidence_sha256": "386a5020d78e8684385e3e07ef869f7bb93b4e64645348892d9e97940f745fb7",
+    "forecast_arrays_modified": false,
+    "formula": "ceil(max(train_realized_c - signed_B6_forecast_c, 0) * 10) / 10",
+    "margin_c": 4.4,
+    "physical_error_bound_proven": false,
+    "version": "train-temperature-upper-reserve-v1"
+  },
+  "status": "frozen",
+  "training": {
+    "backend": {
+      "device": "cpu",
+      "note": "CPU / torch=1; inventory solver feasibility=1e-8; random_seed=0 / parallel=False",
+      "torch_num_threads": 1
+    },
+    "budgets": {
+      "business_budget": 0.0,
+      "business_budget_from_proposal": 1.0,
+      "business_budget_unit": "violation_task_steps (per transition mean)",
+      "carbon_budget": 1.032094466777219,
+      "carbon_budget_from_proposal": 1.0,
+      "carbon_budget_unit": "kgCO2e (per transition mean)",
+      "qualified_proposals": [
+        1.0,
+        0.5,
+        0.25
+      ]
+    },
+    "corrector": {
+      "horizon_policy": "real_episode_remainder",
+      "inventory_version": "terminal-inventory-v1",
+      "mode": "on",
+      "note": "训练/评估同一修正语义；off 留作日后独立重训的机制对照。",
+      "observation_version": "terminal-state-observation-v1",
+      "service_guard_version": "arrived-service-reserve-v3",
+      "service_temperature_margin_c": 4.4,
+      "solver_feasibility_tolerance": 1e-08,
+      "source": "production_default",
+      "source_note": "经 planning.corrector.resolve_corrector_budget 解析；非本地硬编码。",
+      "time_limit_s": 0.25
+    },
+    "multipliers": {
+      "business": {
+        "constraint": "business",
+        "initial_multiplier": 0.0,
+        "learning_rate": 0.01,
+        "learning_rate_formula": "0.01 / scale^2",
+        "max_multiplier": 10.0,
+        "max_multiplier_formula": "10 / scale",
+        "reference_proposal": 1.0,
+        "reference_transition_mean": 0.0,
+        "scale": 1.0,
+        "scale_formula": "max(1, 对应参考策略的该约束逐 transition 均值)"
+      },
+      "carbon": {
+        "constraint": "carbon",
+        "initial_multiplier": 0.0,
+        "learning_rate": 0.009387741027288269,
+        "learning_rate_formula": "0.01 / scale^2",
+        "max_multiplier": 9.689035569801707,
+        "max_multiplier_formula": "10 / scale",
+        "reference_proposal": 1.0,
+        "reference_transition_mean": 1.032094466777219,
+        "scale": 1.032094466777219,
+        "scale_formula": "max(1, 对应参考策略的该约束逐 transition 均值)"
+      }
+    },
+    "optimizer": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "lr": 0.0003,
+      "name": "Adam",
+      "schedule": "none",
+      "weight_decay": 0.0
+    },
+    "policy": {
+      "action_dim": 21,
+      "activation": "Tanh",
+      "critic_heads": 3,
+      "hidden": 64,
+      "hidden_layers": 1,
+      "log_std_init": 0.0,
+      "obs_dim": 523,
+      "obs_dim_source": "formal env（horizon=48 时实测；不硬编码）",
+      "policy_probability": {
+        "probability_measure_version": "float32-rne-normal-tanh-cell-mass-v1",
+        "sampling_version": "normal-float64-stable-squash-once-float32-v1"
+      }
+    },
+    "ppo": {
+      "clip_epsilon": 0.2,
+      "gae_lambda": 0.95,
+      "gamma_formula": "sqrt(0.99)（半小时一步，按每小时 0.99 定义）",
+      "gamma_per_hour": 0.99,
+      "gamma_per_step": 0.99498743710662
+    },
+    "sampling": {
+      "episodes_per_batch": 4,
+      "epochs_per_batch": 4,
+      "forecast_cutoff": 48,
+      "forecast_cutoff_note": "当前 safe_rl_v2/train.py 预检仍为 4；后续训练接线**必须**改为同值 48。",
+      "forecast_source": "B6 ScenarioBundle 的 causal forecast（可见窗口 [t, t+forecast_cutoff)）",
+      "frozen_within_batch": [
+        "old_raw_log_prob",
+        "advantage",
+        "critic_target"
+      ],
+      "horizon": 48,
+      "lagrangian_updates_per_batch": 1,
+      "minibatch_size": 48,
+      "minibatches_per_epoch": 4,
+      "transitions_per_batch": 192
+    },
+    "scale": {
+      "batches_per_seed": 512,
+      "seed_note": "各 RNG 由主种子按固定偏移显式派生；不重播种全局 RNG。",
+      "seed_offsets": {
+        "forecast": 300000,
+        "server": 1,
+        "task": 0
+      },
+      "train_seeds": [
+        0,
+        1,
+        2
+      ],
+      "transitions_per_seed": 98304
+    }
+  },
+  "version": "v3"
+}

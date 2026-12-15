@@ -1,0 +1,21 @@
+{
+  "schema": "grid-pv-mixed-v1",
+  "default_scenario": "pv25",
+  "source_kind": "modeled_scenario",
+  "measured_site_claim": false,
+  "object": "single-operator grid-connected mixed-workload computing room",
+  "selection_rule": "25 kWp PV is the existing full-load site power at 30 C (24.512 kW) rounded up to 5 kW; no policy performance used",
+  "scenarios": {
+    "pv25": {"pv_kwp": 25.0, "wind_kw": 0.0, "role": "main"},
+    "grid_only": {"pv_kwp": 0.0, "wind_kw": 0.0, "role": "no-renewable control"},
+    "pv12_5": {"pv_kwp": 12.5, "wind_kw": 0.0, "role": "half-size sensitivity"},
+    "pv50": {"pv_kwp": 50.0, "wind_kw": 0.0, "role": "double-size sensitivity"},
+    "legacy_rich": {"pv_kwp": 500.0, "wind_kw": 800.0, "role": "original renewable-rich control"}
+  },
+  "hardware": {"server_seed": 1, "server_groups": 20, "base_load": 0.05, "max_task_load": 0.8, "grid_limit_kw": 18.0, "bess_kwh": 100.0, "bess_power_kw": 20.0, "soc_min": 0.1, "soc_max": 0.9, "initial_final_kwh": 50.0, "efficiency_each_way": 0.95, "wear_sgd_per_kwh_throughput": 0.02},
+  "battery_basis": "retain 80 kWh usable / 20 kW = 4 h before discharge loss; dedicated economic BESS, not UPS reserve; no investment-return claim",
+  "workload": {"protocol": "cloud-workload-40-20-25-15-v1", "shares_percent": {"online": 40, "batch_inference": 20, "data_processing": 25, "model_training": 15}, "duration_steps": {"online": [1, 1], "batch_inference": [1, 1], "data_processing": [2, 4], "model_training": [4, 8]}, "deadline_steps": {"online": [1, 1], "batch_inference": [2, 2], "data_processing": [8, 16], "model_training": [24, 48]}, "training_resume_fraction": 0.1, "empirical_sla_claim": false, "change": "audited and retained; no extended deadlines or synthetic workload growth"},
+  "accounting": {"tariff": "modeled half-hour wholesale-price exposure; no retail tariff or site contract claim", "export": false, "pv": "fixed owned assets, zero marginal generation cost; capital cost excluded", "carbon": "unchanged 0.402 kg per purchased kWh; no time-shift-only carbon claim", "normalization": "unchanged frozen parent training references, shared by all scenarios and methods"},
+  "diagnostic": {"training_days": 4, "seed": 0, "arms": ["fixed", "task_rule", "battery_rule", "joint_rule", "task_rule_storage_mpc"], "mpc_steps": 12, "mpc_scope": "storage MILP with causal demand forecast plus task heuristic; not joint task-storage optimum", "automatic_training": false},
+  "sources": ["https://www.nccs.gov.sg/singapores-climate-action/national-circumstances/singapore-approach-to-alternative-energy/", "https://www.energy.gov/cmei/systems/articles/solar-plus-storage-101", "https://github.com/Azure/AzurePublicDataset/blob/master/AzureFunctionsDataset2019.md"]
+}
